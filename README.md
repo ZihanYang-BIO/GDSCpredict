@@ -10,7 +10,8 @@ R package for predicting GDSC2 drug response (`LN_IC50`) from drug molecular fea
 
 **GDSCpredict** provides reproducible R inference for a trained two-branch neural network that combines **987 drug molecular features** (Morgan fingerprints + RDKit descriptors) and **1,000 gene-expression features** (log2(TPM + 1)) to predict fitted **LN_IC50** values from the Genomics of Drug Sensitivity in Cancer (GDSC2) dataset.
 
-< img width="998" height="568" alt="image" src="https://github.com/user-attachments/assets/2157d165-8d16-434b-98de-76ef9a8e045b" />
+<img width="998" height="568" alt="image" src="https://github.com/user-attachments/assets/577b341c-760f-499f-8e44-bff5bfcb78b4" />
+
 
 
 *Data integration, grouped partitioning, model training, evaluation and interpretation workflow.*
@@ -77,7 +78,8 @@ Evaluated on **20,781 held-out drug–cell pairs from 142 cells**:
 
 The joint model reduced RMSE by 9.5% and increased predictive R² from 0.705 to 0.758 relative to the drug-mean baseline.
 
-< img width="998" height="825" alt="image" src="https://github.com/user-attachments/assets/0c899d95-52cb-45d6-9d6d-d526d11e23a0" />
+
+<img width="998" height="825" alt="image" src="https://github.com/user-attachments/assets/dc857545-5a30-4545-b38e-03697a46feda" />
 
 
 
@@ -89,7 +91,8 @@ The joint model reduced RMSE by 9.5% and increased predictive R² from 0.705 to 
 - **SHAP analysis**: **PTK7**, **PDLIM1**, and **RNVU1-7** were among the most influential gene features. Higher PTK7/PDLIM1 expression generally contributed toward lower predicted LN_IC50, while higher MIR100HG contributed toward higher predicted LN_IC50.
 - SHAP values describe model associations learned from the data, not causal effects.
 
-< img width="998" height="720" alt="image" src="https://github.com/user-attachments/assets/c3d7688c-d1b9-4017-9b1e-14d477c2fc2e" />
+<img width="998" height="720" alt="image" src="https://github.com/user-attachments/assets/b363591a-f4f5-4449-9362-41f96c2c2e1e" />
+
 
 
 *Top gene features ranked by mean absolute SHAP value in the joint model.*
