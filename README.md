@@ -30,7 +30,7 @@ Install directly from GitHub:
 
 ```r
 # install.packages("remotes")
-remotes::install_github("larklark499/GDSCpredict")
+remotes::install_github("ZihanYang-BIO/GDSCpredict")
 ```
 
 ## Quick Start
@@ -119,6 +119,7 @@ The joint model reduced RMSE by 9.5% and increased predictive R² from 0.705 to 
 ## Citation
 
 If you use this package, please cite our project repository:
+
 https://github.com/ZihanYang-BIO/GDSCpredict
 ## License
 
