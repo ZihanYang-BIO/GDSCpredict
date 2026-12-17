@@ -1,0 +1,85 @@
+---
+title: "GDSCpredict"
+output:
+  github_document:
+    toc: true
+---
+
+# GDSCpredict
+
+`GDSCpredict` provides R inference for a trained two-branch neural network
+that predicts fitted GDSC2 drug-response values (`LN_IC50`) from drug
+molecular features and baseline gene-expression features.
+
+## Installation
+
+Install the development version from GitHub. Replace `YOUR_GITHUB_USERNAME`
+with the GitHub account that owns this repository.
+
+```{r install, eval=FALSE}
+install.packages("remotes")
+remotes::install_github("YOUR_GITHUB_USERNAME/GDSCpredict")
+```
+
+## Input requirements
+
+The prediction function accepts a `data.frame` containing **1,987 numeric
+features**: 987 drug features (Morgan fingerprint bits and molecular
+descriptors) and 1,000 gene-expression features. Column names must match the
+model feature specification. Columns can be supplied in any order.
+
+The function does not create features from SMILES strings, drug IDs, cell-line
+IDs, or raw expression matrices. Feature generation and preprocessing must
+follow the same pipeline as the training project.
+
+## Usage
+
+```{r usage, eval=FALSE}
+library(GDSCpredict)
+
+example_file <- system.file("examples", "input_features.csv",
+                            package = "GDSCpredict")
+new_features <- read.csv(example_file, check.names = FALSE)
+
+predicted_ln_ic50 <- predict_gdsc(new_features)
+head(predicted_ln_ic50)
+```
+
+A worked example input and reference predictions are included in
+`inst/examples/`.
+
+## Model performance
+
+On the held-out test set, the selected model achieved:
+
+| Metric | Test result |
+|:--|--:|
+| RMSE | 1.327 |
+| MSE | 1.762 |
+| MAE | 0.995 |
+| Pearson correlation | 0.871 |
+| R-squared | 0.758 |
+
+The drug-mean baseline RMSE was 1.466. The evaluation used held-out cell
+models while test drugs were represented in training. These values therefore
+describe generalisation to unseen cell models for known drugs, not prediction
+for entirely unseen compounds.
+
+## Prediction scale and limitations
+
+The output is fitted `LN_IC50`, where lower values generally indicate greater
+sensitivity in the assay context. These are cell-model assay predictions,
+not clinical treatment recommendations. Some fitted IC50 labels may be
+extrapolated beyond tested concentration ranges, which adds uncertainty.
+
+## Reproducibility
+
+The model JSON is bundled in the package, so inference does not require
+Python or PyTorch. The R implementation was checked against Python inference;
+the supplied project validation reported a maximum absolute difference of
+approximately `1.84e-07`.
+
+## Citation and project links
+
+- Shiny application: https://ruoshuih24.shinyapps.io/gdsc-explorer/
+- GitHub repository: add the final public repository URL here.

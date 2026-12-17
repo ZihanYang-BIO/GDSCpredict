@@ -1,0 +1,1988 @@
+feature,kind,unit,training_min,training_max
+Morgan_0000,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0001,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0002,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0003,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0004,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0005,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0007,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0008,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0009,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0010,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0011,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0012,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0013,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0014,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0015,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0016,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0018,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0019,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0020,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0021,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0022,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0023,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0024,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0025,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0026,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0027,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0028,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0029,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0030,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0031,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0032,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0033,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0034,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0035,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0036,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0037,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0038,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0039,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0040,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0041,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0042,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0043,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0044,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0045,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0046,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0047,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0048,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0049,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0050,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0051,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0052,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0053,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0054,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0055,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0056,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0057,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0058,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0059,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0060,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0061,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0062,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0063,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0064,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0065,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0066,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0067,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0068,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0069,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0070,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0071,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0072,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0073,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0074,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0075,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0077,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0078,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0079,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0080,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0081,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0082,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0083,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0084,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0086,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0087,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0088,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0089,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0090,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0091,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0092,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0094,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0095,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0096,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0097,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0098,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0099,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0100,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0101,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0102,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0104,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0105,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0106,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0107,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0108,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0109,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0110,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0111,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0112,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0113,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0114,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0115,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0116,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0117,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0118,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0119,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0121,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0122,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0123,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0124,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0126,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0127,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0128,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0129,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0130,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0131,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0132,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0133,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0134,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0135,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0136,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0137,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0138,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0139,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0140,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0141,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0142,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0143,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0144,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0145,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0146,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0147,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0148,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0149,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0150,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0151,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0152,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0153,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0154,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0155,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0156,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0157,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0158,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0159,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0160,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0161,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0162,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0163,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0164,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0165,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0167,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0168,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0169,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0170,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0171,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0172,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0173,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0174,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0175,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0176,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0177,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0179,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0180,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0181,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0182,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0183,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0184,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0185,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0186,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0187,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0188,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0189,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0190,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0191,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0192,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0193,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0194,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0196,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0197,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0198,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0200,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0201,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0202,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0203,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0204,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0205,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0206,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0207,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0208,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0209,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0210,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0211,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0212,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0213,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0214,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0215,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0216,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0217,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0218,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0219,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0221,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0222,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0223,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0224,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0225,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0226,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0227,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0228,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0229,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0230,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0231,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0232,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0233,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0234,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0235,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0236,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0237,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0238,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0240,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0241,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0242,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0243,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0244,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0245,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0246,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0247,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0248,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0249,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0250,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0251,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0252,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0253,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0255,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0257,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0258,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0259,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0260,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0261,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0262,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0263,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0264,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0265,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0266,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0267,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0268,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0270,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0271,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0272,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0273,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0274,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0275,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0276,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0277,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0278,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0279,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0280,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0281,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0282,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0283,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0284,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0285,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0286,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0287,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0288,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0289,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0290,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0291,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0292,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0293,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0294,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0295,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0296,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0297,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0298,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0299,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0300,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0301,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0302,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0303,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0305,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0306,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0307,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0308,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0309,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0310,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0311,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0312,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0313,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0314,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0315,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0316,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0317,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0318,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0319,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0320,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0321,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0322,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0323,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0324,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0325,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0326,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0327,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0328,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0329,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0330,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0331,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0332,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0333,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0334,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0335,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0336,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0337,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0338,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0339,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0340,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0341,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0342,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0343,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0344,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0345,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0346,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0347,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0348,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0349,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0350,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0352,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0353,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0354,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0355,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0357,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0358,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0359,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0360,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0361,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0362,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0363,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0364,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0365,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0366,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0367,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0368,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0369,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0370,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0371,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0372,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0373,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0375,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0376,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0377,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0378,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0379,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0380,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0381,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0382,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0383,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0384,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0385,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0386,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0387,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0388,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0389,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0390,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0391,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0392,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0393,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0394,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0395,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0396,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0397,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0398,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0399,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0400,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0401,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0402,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0403,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0404,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0405,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0406,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0407,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0408,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0409,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0410,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0411,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0412,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0413,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0414,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0415,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0416,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0417,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0418,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0419,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0420,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0421,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0422,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0423,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0424,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0425,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0426,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0427,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0428,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0429,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0430,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0431,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0432,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0433,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0434,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0435,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0436,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0437,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0438,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0439,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0440,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0441,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0443,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0444,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0445,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0446,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0447,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0448,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0449,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0451,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0452,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0453,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0454,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0455,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0456,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0458,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0459,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0460,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0461,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0462,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0463,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0464,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0465,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0466,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0467,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0468,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0469,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0470,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0471,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0472,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0473,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0474,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0475,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0476,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0477,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0478,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0479,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0480,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0481,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0482,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0483,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0484,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0485,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0486,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0487,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0488,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0489,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0490,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0491,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0492,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0493,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0494,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0495,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0496,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0497,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0498,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0499,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0500,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0501,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0502,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0503,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0504,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0505,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0506,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0507,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0508,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0509,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0510,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0511,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0512,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0513,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0514,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0515,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0516,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0517,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0518,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0519,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0520,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0521,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0522,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0523,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0524,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0525,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0526,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0527,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0529,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0530,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0531,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0532,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0533,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0534,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0535,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0536,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0537,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0538,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0539,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0540,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0541,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0542,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0543,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0544,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0545,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0546,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0547,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0548,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0549,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0550,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0551,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0552,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0553,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0554,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0555,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0556,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0557,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0558,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0559,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0560,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0561,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0562,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0563,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0564,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0565,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0567,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0568,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0569,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0570,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0571,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0573,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0574,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0575,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0576,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0577,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0578,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0579,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0580,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0581,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0582,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0583,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0584,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0585,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0586,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0587,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0588,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0589,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0590,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0591,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0592,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0593,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0594,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0595,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0596,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0597,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0598,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0599,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0600,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0601,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0602,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0603,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0604,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0605,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0606,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0607,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0608,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0609,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0610,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0611,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0613,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0614,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0617,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0618,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0619,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0620,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0621,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0622,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0623,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0624,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0625,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0626,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0627,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0628,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0629,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0630,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0631,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0633,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0634,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0635,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0636,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0637,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0638,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0639,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0640,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0641,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0642,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0643,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0644,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0645,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0646,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0647,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0648,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0649,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0650,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0652,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0653,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0654,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0655,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0656,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0657,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0658,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0659,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0660,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0661,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0662,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0664,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0665,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0666,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0667,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0668,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0669,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0670,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0671,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0672,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0673,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0674,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0675,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0676,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0677,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0678,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0679,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0680,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0681,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0682,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0683,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0684,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0685,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0686,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0687,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0688,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0689,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0690,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0691,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0692,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0693,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0694,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0695,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0697,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0698,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0699,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0700,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0701,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0702,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0703,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0705,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0706,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0707,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0708,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0709,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0710,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0711,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0712,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0713,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0714,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0715,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0716,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0717,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0718,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0719,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0720,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0721,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0722,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0723,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0724,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0725,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0726,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0727,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0728,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0729,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0730,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0731,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0732,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0733,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0734,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0735,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0736,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0737,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0738,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0739,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0741,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0742,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0743,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0744,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0745,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0747,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0748,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0749,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0750,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0751,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0752,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0753,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0754,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0755,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0757,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0758,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0759,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0760,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0761,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0762,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0763,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0764,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0765,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0766,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0767,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0768,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0770,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0771,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0772,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0773,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0774,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0775,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0776,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0777,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0778,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0779,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0780,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0781,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0782,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0783,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0784,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0785,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0786,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0787,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0788,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0789,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0790,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0791,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0792,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0794,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0795,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0796,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0797,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0798,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0799,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0800,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0801,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0802,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0804,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0806,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0807,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0808,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0809,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0810,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0811,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0812,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0813,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0814,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0815,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0816,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0817,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0819,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0820,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0821,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0823,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0824,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0825,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0826,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0827,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0828,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0829,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0830,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0831,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0832,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0833,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0834,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0835,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0836,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0837,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0838,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0839,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0840,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0841,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0842,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0843,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0844,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0845,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0846,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0847,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0848,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0849,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0850,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0851,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0852,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0853,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0854,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0855,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0856,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0857,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0858,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0859,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0860,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0861,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0863,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0864,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0865,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0866,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0867,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0868,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0869,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0870,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0871,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0872,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0873,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0874,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0875,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0876,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0877,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0878,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0879,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0880,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0881,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0882,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0883,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0884,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0885,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0886,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0887,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0888,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0889,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0890,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0891,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0892,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0893,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0894,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0895,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0896,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0897,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0898,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0899,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0901,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0902,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0903,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0904,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0905,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0906,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0907,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0908,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0909,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0910,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0911,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0913,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0915,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0917,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0918,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0919,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0920,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0921,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0922,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0923,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0924,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0925,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0926,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0927,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0928,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0929,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0930,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0931,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0932,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0933,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0934,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0935,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0936,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0937,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0938,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0939,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0940,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0941,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0942,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0943,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0944,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0945,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0946,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0947,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0948,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0949,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0950,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0951,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0952,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0953,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0954,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0955,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0956,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0957,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0958,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0959,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0960,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0961,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0962,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0963,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0964,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0965,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0966,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0967,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0969,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0970,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0971,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0973,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0974,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0975,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0976,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0977,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0978,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0979,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0980,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0981,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0982,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0983,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0984,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0985,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0986,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0987,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0988,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0989,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0990,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0991,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0992,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0993,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0994,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0995,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0996,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0997,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0998,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_0999,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1000,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1001,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1002,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1003,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1004,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1005,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1006,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1007,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1008,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1009,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1010,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1011,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1012,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1013,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1014,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1017,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1018,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1019,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1020,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1021,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1022,drug,0/1 fingerprint bit,0.0,1.0
+Morgan_1023,drug,0/1 fingerprint bit,0.0,1.0
+MolWt,drug,RDKit descriptor,123.11100006103516,1415.5760498046875
+MolLogP,drug,RDKit descriptor,-7.703579902648926,8.833200454711914
+TPSA,drug,RDKit descriptor,12.470000267028809,627.0700073242188
+NumHDonors,drug,RDKit descriptor,0.0,20.0
+NumHAcceptors,drug,RDKit descriptor,1.0,31.0
+NumRotatableBonds,drug,RDKit descriptor,0.0,35.0
+HeavyAtomCount,drug,RDKit descriptor,9.0,96.0
+RingCount,drug,RDKit descriptor,1.0,9.0
+NumAromaticRings,drug,RDKit descriptor,0.0,6.0
+FractionCSP3,drug,RDKit descriptor,0.0,0.8999999761581421
+NumHeteroatoms,drug,RDKit descriptor,2.0,41.0
+BalabanJ,drug,RDKit descriptor,0.8579255938529968,3.523897647857666
+BertzCT,drug,RDKit descriptor,207.5576629638672,3416.97509765625
+LabuteASA,drug,RDKit descriptor,48.35927963256836,558.8102416992188
+MolMR,drug,RDKit descriptor,27.641399383544922,338.7773132324219
+NHOHCount,drug,RDKit descriptor,0.0,25.0
+gene_ENSG00000171345,gene,log2(TPM+1),0.0,12.382699966430664
+gene_ENSG00000113140,gene,log2(TPM+1),0.0,14.31029987335205
+gene_ENSG00000257529,gene,log2(TPM+1),0.0,10.853699684143066
+gene_ENSG00000026025,gene,log2(TPM+1),0.0,14.440500259399414
+gene_ENSG00000135480,gene,log2(TPM+1),0.0,12.833000183105469
+gene_ENSG00000154277,gene,log2(TPM+1),0.0,11.004899978637695
+gene_ENSG00000120708,gene,log2(TPM+1),0.0,12.93589973449707
+gene_ENSG00000170421,gene,log2(TPM+1),0.014399999752640724,13.536999702453613
+gene_ENSG00000167644,gene,log2(TPM+1),0.0,11.047499656677246
+gene_ENSG00000129824,gene,log2(TPM+1),0.0,11.30049991607666
+gene_ENSG00000019582,gene,log2(TPM+1),0.08410000056028366,12.72439956665039
+gene_ENSG00000197956,gene,log2(TPM+1),0.0,14.611300468444824
+gene_ENSG00000111057,gene,log2(TPM+1),0.0,13.572799682617188
+gene_ENSG00000119888,gene,log2(TPM+1),0.0,11.40779972076416
+gene_ENSG00000115414,gene,log2(TPM+1),0.28690001368522644,14.406299591064453
+gene_ENSG00000163993,gene,log2(TPM+1),0.0,14.264699935913086
+gene_ENSG00000089356,gene,log2(TPM+1),0.0,12.28909969329834
+gene_ENSG00000184292,gene,log2(TPM+1),0.0,11.614700317382812
+gene_ENSG00000146674,gene,log2(TPM+1),0.0,13.39840030670166
+gene_ENSG00000105974,gene,log2(TPM+1),0.0,11.607099533081055
+gene_ENSG00000188643,gene,log2(TPM+1),0.0,11.581199645996094
+gene_ENSG00000128422,gene,log2(TPM+1),0.0,14.236700057983398
+gene_ENSG00000189334,gene,log2(TPM+1),0.0,11.637399673461914
+gene_ENSG00000135046,gene,log2(TPM+1),0.0,12.543999671936035
+gene_ENSG00000167642,gene,log2(TPM+1),0.0,12.363100051879883
+gene_ENSG00000106366,gene,log2(TPM+1),0.0,12.34000015258789
+gene_ENSG00000163453,gene,log2(TPM+1),0.028599999845027924,11.522100448608398
+gene_ENSG00000106541,gene,log2(TPM+1),0.0,12.756199836730957
+gene_ENSG00000166741,gene,log2(TPM+1),0.0,11.001700401306152
+gene_ENSG00000124107,gene,log2(TPM+1),0.0,11.190600395202637
+gene_ENSG00000272398,gene,log2(TPM+1),0.0,14.394700050354004
+gene_ENSG00000147676,gene,log2(TPM+1),0.0,9.931099891662598
+gene_ENSG00000169908,gene,log2(TPM+1),0.0,10.916000366210938
+gene_ENSG00000204379,gene,log2(TPM+1),0.0,11.10319995880127
+gene_ENSG00000189143,gene,log2(TPM+1),0.0,10.91510009765625
+gene_ENSG00000204287,gene,log2(TPM+1),0.0,11.831199645996094
+gene_ENSG00000118785,gene,log2(TPM+1),0.0,12.8858003616333
+gene_ENSG00000175793,gene,log2(TPM+1),0.014399999752640724,10.699000358581543
+gene_ENSG00000148346,gene,log2(TPM+1),0.0,13.153499603271484
+gene_ENSG00000100097,gene,log2(TPM+1),0.5460000038146973,13.605600357055664
+gene_ENSG00000163435,gene,log2(TPM+1),0.0,10.266400337219238
+gene_ENSG00000147889,gene,log2(TPM+1),0.0,9.71030044555664
+gene_ENSG00000165949,gene,log2(TPM+1),0.05660000070929527,12.71660041809082
+gene_ENSG00000169715,gene,log2(TPM+1),0.0,12.24839973449707
+gene_ENSG00000111348,gene,log2(TPM+1),0.0,11.166000366210938
+gene_ENSG00000122862,gene,log2(TPM+1),0.0,12.028300285339355
+gene_ENSG00000008394,gene,log2(TPM+1),0.0,11.459199905395508
+gene_ENSG00000258017,gene,log2(TPM+1),0.16349999606609344,9.949600219726562
+gene_ENSG00000185885,gene,log2(TPM+1),0.0,11.888299942016602
+gene_ENSG00000115380,gene,log2(TPM+1),0.0,12.042699813842773
+gene_ENSG00000136167,gene,log2(TPM+1),0.0,10.84630012512207
+gene_ENSG00000142871,gene,log2(TPM+1),0.0,11.74590015411377
+gene_ENSG00000026508,gene,log2(TPM+1),0.0,12.457799911499023
+gene_ENSG00000164692,gene,log2(TPM+1),0.0,14.093400001525879
+gene_ENSG00000142089,gene,log2(TPM+1),0.0,12.176199913024902
+gene_ENSG00000120885,gene,log2(TPM+1),0.0,14.03849983215332
+gene_ENSG00000165092,gene,log2(TPM+1),0.0,12.653900146484375
+gene_ENSG00000181885,gene,log2(TPM+1),0.014399999752640724,9.354599952697754
+gene_ENSG00000148671,gene,log2(TPM+1),0.0,11.215499877929688
+gene_ENSG00000176153,gene,log2(TPM+1),0.028599999845027924,11.49530029296875
+gene_ENSG00000107984,gene,log2(TPM+1),0.0,10.957900047302246
+gene_ENSG00000142173,gene,log2(TPM+1),0.0,11.378100395202637
+gene_ENSG00000132698,gene,log2(TPM+1),0.0,8.866399765014648
+gene_ENSG00000137801,gene,log2(TPM+1),0.014399999752640724,11.506099700927734
+gene_ENSG00000130600,gene,log2(TPM+1),0.0,14.520099639892578
+gene_ENSG00000142910,gene,log2(TPM+1),0.0,10.059599876403809
+gene_ENSG00000163430,gene,log2(TPM+1),0.014399999752640724,10.959099769592285
+gene_ENSG00000115457,gene,log2(TPM+1),0.0,11.842599868774414
+gene_ENSG00000151632,gene,log2(TPM+1),0.0,12.898900032043457
+gene_ENSG00000133169,gene,log2(TPM+1),0.0,10.475099563598633
+gene_ENSG00000186081,gene,log2(TPM+1),0.0,12.740400314331055
+gene_ENSG00000184254,gene,log2(TPM+1),0.0,11.112299919128418
+gene_ENSG00000163220,gene,log2(TPM+1),0.0,13.973400115966797
+gene_ENSG00000101210,gene,log2(TPM+1),0.0,11.005399703979492
+gene_ENSG00000176788,gene,log2(TPM+1),0.0,10.133999824523926
+gene_ENSG00000198959,gene,log2(TPM+1),0.0,10.661600112915039
+gene_ENSG00000149418,gene,log2(TPM+1),0.0,9.380599975585938
+gene_ENSG00000196754,gene,log2(TPM+1),0.0,12.122599601745605
+gene_ENSG00000177469,gene,log2(TPM+1),0.0,9.479900360107422
+gene_ENSG00000115461,gene,log2(TPM+1),0.0,11.774999618530273
+gene_ENSG00000101335,gene,log2(TPM+1),0.0,10.728599548339844
+gene_ENSG00000196154,gene,log2(TPM+1),0.05660000070929527,13.608400344848633
+gene_ENSG00000105825,gene,log2(TPM+1),0.0,12.48009967803955
+gene_ENSG00000114115,gene,log2(TPM+1),0.0,11.922499656677246
+gene_ENSG00000136732,gene,log2(TPM+1),0.0,9.4822998046875
+gene_ENSG00000161249,gene,log2(TPM+1),0.0,10.887200355529785
+gene_ENSG00000039068,gene,log2(TPM+1),0.0,8.925000190734863
+gene_ENSG00000138772,gene,log2(TPM+1),0.0,9.962400436401367
+gene_ENSG00000122861,gene,log2(TPM+1),0.0,10.461199760437012
+gene_ENSG00000167601,gene,log2(TPM+1),0.0,9.583200454711914
+gene_ENSG00000229807,gene,log2(TPM+1),0.0,9.802300453186035
+gene_ENSG00000130303,gene,log2(TPM+1),0.0,11.031599998474121
+gene_ENSG00000087245,gene,log2(TPM+1),0.0,11.272100448608398
+gene_ENSG00000196139,gene,log2(TPM+1),0.0,12.141799926757812
+gene_ENSG00000058085,gene,log2(TPM+1),0.0,10.487099647521973
+gene_ENSG00000013588,gene,log2(TPM+1),0.0,10.255499839782715
+gene_ENSG00000100234,gene,log2(TPM+1),0.0,11.196499824523926
+gene_ENSG00000115648,gene,log2(TPM+1),0.0,10.153599739074707
+gene_ENSG00000221867,gene,log2(TPM+1),0.0,8.707900047302246
+gene_ENSG00000125148,gene,log2(TPM+1),0.04259999841451645,15.030699729919434
+gene_ENSG00000118523,gene,log2(TPM+1),0.0,11.617500305175781
+gene_ENSG00000110092,gene,log2(TPM+1),0.014399999752640724,11.236300468444824
+gene_ENSG00000154096,gene,log2(TPM+1),0.0,12.881699562072754
+gene_ENSG00000214049,gene,log2(TPM+1),0.0,10.372900009155273
+gene_ENSG00000010278,gene,log2(TPM+1),0.0,11.376299858093262
+gene_ENSG00000130513,gene,log2(TPM+1),0.0,11.878000259399414
+gene_ENSG00000134871,gene,log2(TPM+1),0.0,10.558699607849121
+gene_ENSG00000197747,gene,log2(TPM+1),0.0,12.274900436401367
+gene_ENSG00000213145,gene,log2(TPM+1),0.0,11.27910041809082
+gene_ENSG00000205426,gene,log2(TPM+1),0.0,11.935799598693848
+gene_ENSG00000131981,gene,log2(TPM+1),0.028599999845027924,10.98639965057373
+gene_ENSG00000134531,gene,log2(TPM+1),0.0,10.087599754333496
+gene_ENSG00000105971,gene,log2(TPM+1),0.0,10.22189998626709
+gene_ENSG00000138119,gene,log2(TPM+1),0.0,9.421199798583984
+gene_ENSG00000050165,gene,log2(TPM+1),0.0,10.619000434875488
+gene_ENSG00000163191,gene,log2(TPM+1),0.0,12.469200134277344
+gene_ENSG00000169439,gene,log2(TPM+1),0.0,10.253499984741211
+gene_ENSG00000117525,gene,log2(TPM+1),0.0,11.586999893188477
+gene_ENSG00000157227,gene,log2(TPM+1),0.05660000070929527,10.894599914550781
+gene_ENSG00000008517,gene,log2(TPM+1),0.0,10.898799896240234
+gene_ENSG00000141756,gene,log2(TPM+1),0.028599999845027924,9.890999794006348
+gene_ENSG00000187134,gene,log2(TPM+1),0.0,13.208800315856934
+gene_ENSG00000162511,gene,log2(TPM+1),0.014399999752640724,10.418800354003906
+gene_ENSG00000122786,gene,log2(TPM+1),0.0,11.026200294494629
+gene_ENSG00000108821,gene,log2(TPM+1),0.0,13.725000381469727
+gene_ENSG00000185201,gene,log2(TPM+1),0.0,11.968299865722656
+gene_ENSG00000111319,gene,log2(TPM+1),0.0,10.35159969329834
+gene_ENSG00000041982,gene,log2(TPM+1),0.0,10.087800025939941
+gene_ENSG00000152661,gene,log2(TPM+1),0.0,10.15880012512207
+gene_ENSG00000242265,gene,log2(TPM+1),0.0,11.041399955749512
+gene_ENSG00000091986,gene,log2(TPM+1),0.014399999752640724,11.214400291442871
+gene_ENSG00000150687,gene,log2(TPM+1),0.0,10.023799896240234
+gene_ENSG00000051523,gene,log2(TPM+1),0.05660000070929527,10.35830020904541
+gene_ENSG00000130707,gene,log2(TPM+1),0.0,11.524299621582031
+gene_ENSG00000175592,gene,log2(TPM+1),0.04259999841451645,10.145099639892578
+gene_ENSG00000137285,gene,log2(TPM+1),0.0,10.416199684143066
+gene_ENSG00000132470,gene,log2(TPM+1),0.05660000070929527,10.523900032043457
+gene_ENSG00000185686,gene,log2(TPM+1),0.0,10.07409954071045
+gene_ENSG00000187498,gene,log2(TPM+1),0.0,10.44379997253418
+gene_ENSG00000145632,gene,log2(TPM+1),0.0,10.4576997756958
+gene_ENSG00000180353,gene,log2(TPM+1),0.0,8.621199607849121
+gene_ENSG00000163347,gene,log2(TPM+1),0.0,10.824399948120117
+gene_ENSG00000005884,gene,log2(TPM+1),0.0,10.934900283813477
+gene_ENSG00000142156,gene,log2(TPM+1),0.0,10.880499839782715
+gene_ENSG00000101443,gene,log2(TPM+1),0.0,10.26609992980957
+gene_ENSG00000197172,gene,log2(TPM+1),0.0,8.189499855041504
+gene_ENSG00000128340,gene,log2(TPM+1),0.0,9.806500434875488
+gene_ENSG00000077942,gene,log2(TPM+1),0.0,10.024299621582031
+gene_ENSG00000109321,gene,log2(TPM+1),0.0,11.2076997756958
+gene_ENSG00000230043,gene,log2(TPM+1),0.0,10.452199935913086
+gene_ENSG00000231389,gene,log2(TPM+1),0.0,10.577500343322754
+gene_ENSG00000196878,gene,log2(TPM+1),0.0,9.69320011138916
+gene_ENSG00000134013,gene,log2(TPM+1),0.09759999811649323,10.932299613952637
+gene_ENSG00000135919,gene,log2(TPM+1),0.014399999752640724,12.696499824523926
+gene_ENSG00000130755,gene,log2(TPM+1),0.0,9.82409954071045
+gene_ENSG00000130508,gene,log2(TPM+1),0.0,10.030799865722656
+gene_ENSG00000166681,gene,log2(TPM+1),0.0,10.115300178527832
+gene_ENSG00000166145,gene,log2(TPM+1),0.0,9.252099990844727
+gene_ENSG00000109113,gene,log2(TPM+1),0.04259999841451645,9.383099555969238
+gene_ENSG00000104723,gene,log2(TPM+1),0.0,9.062299728393555
+gene_ENSG00000129354,gene,log2(TPM+1),0.0,8.453700065612793
+gene_ENSG00000135318,gene,log2(TPM+1),0.0,9.674599647521973
+gene_ENSG00000113657,gene,log2(TPM+1),0.0,10.239700317382812
+gene_ENSG00000038427,gene,log2(TPM+1),0.0,9.91569995880127
+gene_ENSG00000125726,gene,log2(TPM+1),0.0,9.426600456237793
+gene_ENSG00000130635,gene,log2(TPM+1),0.0,11.036700248718262
+gene_ENSG00000214548,gene,log2(TPM+1),0.0,11.789999961853027
+gene_ENSG00000234745,gene,log2(TPM+1),0.014399999752640724,12.506999969482422
+gene_ENSG00000110492,gene,log2(TPM+1),0.2630000114440918,11.287400245666504
+gene_ENSG00000096696,gene,log2(TPM+1),0.0,8.619600296020508
+gene_ENSG00000141753,gene,log2(TPM+1),0.0,11.111300468444824
+gene_ENSG00000143320,gene,log2(TPM+1),0.09759999811649323,11.780500411987305
+gene_ENSG00000134802,gene,log2(TPM+1),0.0,9.287500381469727
+gene_ENSG00000166033,gene,log2(TPM+1),0.0,8.982199668884277
+gene_ENSG00000198467,gene,log2(TPM+1),0.05660000070929527,11.480899810791016
+gene_ENSG00000111799,gene,log2(TPM+1),0.0,10.71399974822998
+gene_ENSG00000125730,gene,log2(TPM+1),0.0,10.56149959564209
+gene_ENSG00000134202,gene,log2(TPM+1),0.0,11.209600448608398
+gene_ENSG00000102265,gene,log2(TPM+1),0.0,12.625100135803223
+gene_ENSG00000104413,gene,log2(TPM+1),0.0,8.191200256347656
+gene_ENSG00000108602,gene,log2(TPM+1),0.0,11.835200309753418
+gene_ENSG00000159166,gene,log2(TPM+1),0.0,8.172100067138672
+gene_ENSG00000211592,gene,log2(TPM+1),0.0,16.1968994140625
+gene_ENSG00000185215,gene,log2(TPM+1),0.0,10.484999656677246
+gene_ENSG00000121966,gene,log2(TPM+1),0.0,10.01509952545166
+gene_ENSG00000117472,gene,log2(TPM+1),0.0,9.802599906921387
+gene_ENSG00000176046,gene,log2(TPM+1),0.0,10.257699966430664
+gene_ENSG00000230937,gene,log2(TPM+1),0.0,11.254599571228027
+gene_ENSG00000205420,gene,log2(TPM+1),0.0,12.156299591064453
+gene_ENSG00000206585,gene,log2(TPM+1),0.0,11.411999702453613
+gene_ENSG00000108846,gene,log2(TPM+1),0.0,8.997900009155273
+gene_ENSG00000117519,gene,log2(TPM+1),0.014399999752640724,10.469099998474121
+gene_ENSG00000170955,gene,log2(TPM+1),0.0,9.29740047454834
+gene_ENSG00000104368,gene,log2(TPM+1),0.014399999752640724,10.248900413513184
+gene_ENSG00000168542,gene,log2(TPM+1),0.0,12.04699993133545
+gene_ENSG00000204382,gene,log2(TPM+1),0.0,11.009099960327148
+gene_ENSG00000109846,gene,log2(TPM+1),0.0,11.156299591064453
+gene_ENSG00000167165,gene,log2(TPM+1),0.0,9.363100051879883
+gene_ENSG00000135373,gene,log2(TPM+1),0.0,8.568699836730957
+gene_ENSG00000267795,gene,log2(TPM+1),0.0,9.250200271606445
+gene_ENSG00000198910,gene,log2(TPM+1),0.0,9.90429973602295
+gene_ENSG00000170558,gene,log2(TPM+1),0.0,8.694700241088867
+gene_ENSG00000062038,gene,log2(TPM+1),0.0,9.784700393676758
+gene_ENSG00000111321,gene,log2(TPM+1),0.0,8.650500297546387
+gene_ENSG00000109472,gene,log2(TPM+1),0.0,11.968500137329102
+gene_ENSG00000196126,gene,log2(TPM+1),0.0,11.150199890136719
+gene_ENSG00000163565,gene,log2(TPM+1),0.0,10.124899864196777
+gene_ENSG00000118640,gene,log2(TPM+1),0.17630000412464142,9.322699546813965
+gene_ENSG00000167779,gene,log2(TPM+1),0.0,10.116000175476074
+gene_ENSG00000052344,gene,log2(TPM+1),0.0,10.459099769592285
+gene_ENSG00000150782,gene,log2(TPM+1),0.0,8.673500061035156
+gene_ENSG00000215845,gene,log2(TPM+1),0.0,8.784099578857422
+gene_ENSG00000106484,gene,log2(TPM+1),0.05660000070929527,11.03849983215332
+gene_ENSG00000127324,gene,log2(TPM+1),0.0,11.437199592590332
+gene_ENSG00000135047,gene,log2(TPM+1),0.0,11.348199844360352
+gene_ENSG00000166920,gene,log2(TPM+1),0.0,10.254199981689453
+gene_ENSG00000173156,gene,log2(TPM+1),0.0,8.418899536132812
+gene_ENSG00000111907,gene,log2(TPM+1),0.028599999845027924,10.95419979095459
+gene_ENSG00000163359,gene,log2(TPM+1),0.0,12.10219955444336
+gene_ENSG00000145287,gene,log2(TPM+1),0.0,10.704400062561035
+gene_ENSG00000265190,gene,log2(TPM+1),0.0,9.397700309753418
+gene_ENSG00000144063,gene,log2(TPM+1),0.0,8.559300422668457
+gene_ENSG00000163739,gene,log2(TPM+1),0.0,11.025099754333496
+gene_ENSG00000169429,gene,log2(TPM+1),0.0,12.867799758911133
+gene_ENSG00000204262,gene,log2(TPM+1),0.04259999841451645,10.124500274658203
+gene_ENSG00000118308,gene,log2(TPM+1),0.0,11.32409954071045
+gene_ENSG00000102879,gene,log2(TPM+1),0.1889999955892563,10.317399978637695
+gene_ENSG00000128739,gene,log2(TPM+1),0.0,10.057499885559082
+gene_ENSG00000184363,gene,log2(TPM+1),0.0,8.165499687194824
+gene_ENSG00000205336,gene,log2(TPM+1),0.0,9.366000175476074
+gene_ENSG00000170345,gene,log2(TPM+1),0.12430000305175781,11.280400276184082
+gene_ENSG00000137331,gene,log2(TPM+1),0.226500004529953,11.141200065612793
+gene_ENSG00000042493,gene,log2(TPM+1),0.05660000070929527,10.923700332641602
+gene_ENSG00000142227,gene,log2(TPM+1),0.44359999895095825,10.73270034790039
+gene_ENSG00000108691,gene,log2(TPM+1),0.0,10.401599884033203
+gene_ENSG00000182985,gene,log2(TPM+1),0.0,9.533300399780273
+gene_ENSG00000170627,gene,log2(TPM+1),0.0,8.795700073242188
+gene_ENSG00000084207,gene,log2(TPM+1),0.0,12.666600227355957
+gene_ENSG00000152377,gene,log2(TPM+1),0.0,9.276000022888184
+gene_ENSG00000196562,gene,log2(TPM+1),0.0,9.284899711608887
+gene_ENSG00000006327,gene,log2(TPM+1),0.226500004529953,10.122900009155273
+gene_ENSG00000137699,gene,log2(TPM+1),0.0,9.40999984741211
+gene_ENSG00000172927,gene,log2(TPM+1),0.0,9.046500205993652
+gene_ENSG00000223865,gene,log2(TPM+1),0.0,10.07800006866455
+gene_ENSG00000181019,gene,log2(TPM+1),0.28690001368522644,12.042499542236328
+gene_ENSG00000108679,gene,log2(TPM+1),0.028599999845027924,10.796699523925781
+gene_ENSG00000211899,gene,log2(TPM+1),0.0,13.469400405883789
+gene_ENSG00000148677,gene,log2(TPM+1),0.0,10.882399559020996
+gene_ENSG00000017483,gene,log2(TPM+1),0.028599999845027924,9.02560043334961
+gene_ENSG00000165215,gene,log2(TPM+1),0.0,9.678500175476074
+gene_ENSG00000187244,gene,log2(TPM+1),0.0,10.975000381469727
+gene_ENSG00000103485,gene,log2(TPM+1),0.0,9.245100021362305
+gene_ENSG00000065618,gene,log2(TPM+1),0.0,10.637399673461914
+gene_ENSG00000101160,gene,log2(TPM+1),0.09759999811649323,9.777899742126465
+gene_ENSG00000148344,gene,log2(TPM+1),0.0,9.326800346374512
+gene_ENSG00000246705,gene,log2(TPM+1),0.0,10.262800216674805
+gene_ENSG00000137440,gene,log2(TPM+1),0.0,10.68970012664795
+gene_ENSG00000182809,gene,log2(TPM+1),0.0,9.572799682617188
+gene_ENSG00000003436,gene,log2(TPM+1),0.0,9.292499542236328
+gene_ENSG00000172037,gene,log2(TPM+1),0.014399999752640724,9.670700073242188
+gene_ENSG00000171951,gene,log2(TPM+1),0.0,10.769800186157227
+gene_ENSG00000142627,gene,log2(TPM+1),0.0,8.494000434875488
+gene_ENSG00000086548,gene,log2(TPM+1),0.0,11.800399780273438
+gene_ENSG00000123689,gene,log2(TPM+1),0.0,11.577300071716309
+gene_ENSG00000130203,gene,log2(TPM+1),0.16349999606609344,10.876199722290039
+gene_ENSG00000128510,gene,log2(TPM+1),0.0,9.956500053405762
+gene_ENSG00000143119,gene,log2(TPM+1),0.0,8.939900398254395
+gene_ENSG00000132465,gene,log2(TPM+1),0.0,14.53439998626709
+gene_ENSG00000136235,gene,log2(TPM+1),0.0,10.555500030517578
+gene_ENSG00000024422,gene,log2(TPM+1),0.0,8.68340015411377
+gene_ENSG00000146648,gene,log2(TPM+1),0.0,11.029000282287598
+gene_ENSG00000206075,gene,log2(TPM+1),0.0,9.53219985961914
+gene_ENSG00000149948,gene,log2(TPM+1),0.0,10.058500289916992
+gene_ENSG00000147168,gene,log2(TPM+1),0.0,9.583600044250488
+gene_ENSG00000105699,gene,log2(TPM+1),0.1889999955892563,8.714699745178223
+gene_ENSG00000067048,gene,log2(TPM+1),0.0,7.859000205993652
+gene_ENSG00000177706,gene,log2(TPM+1),0.0,10.409700393676758
+gene_ENSG00000167767,gene,log2(TPM+1),0.0,9.362099647521973
+gene_ENSG00000125968,gene,log2(TPM+1),0.04259999841451645,10.707599639892578
+gene_ENSG00000105369,gene,log2(TPM+1),0.0,10.485799789428711
+gene_ENSG00000147065,gene,log2(TPM+1),0.0,9.888099670410156
+gene_ENSG00000102024,gene,log2(TPM+1),0.0,9.661199569702148
+gene_ENSG00000139211,gene,log2(TPM+1),0.0,9.2923002243042
+gene_ENSG00000204389,gene,log2(TPM+1),0.0,9.360199928283691
+gene_ENSG00000189060,gene,log2(TPM+1),0.0,10.725600242614746
+gene_ENSG00000164176,gene,log2(TPM+1),0.0,9.04259967803955
+gene_ENSG00000113739,gene,log2(TPM+1),0.0,10.858599662780762
+gene_ENSG00000075618,gene,log2(TPM+1),0.04259999841451645,10.049799919128418
+gene_ENSG00000089327,gene,log2(TPM+1),0.0,11.000200271606445
+gene_ENSG00000131711,gene,log2(TPM+1),0.0,9.394399642944336
+gene_ENSG00000105976,gene,log2(TPM+1),0.0,10.987500190734863
+gene_ENSG00000198930,gene,log2(TPM+1),0.0,8.458499908447266
+gene_ENSG00000106853,gene,log2(TPM+1),0.0,10.336600303649902
+gene_ENSG00000141934,gene,log2(TPM+1),0.0,8.24470043182373
+gene_ENSG00000170476,gene,log2(TPM+1),0.0,11.182000160217285
+gene_ENSG00000160180,gene,log2(TPM+1),0.0,11.040499687194824
+gene_ENSG00000197249,gene,log2(TPM+1),0.0,12.999600410461426
+gene_ENSG00000198074,gene,log2(TPM+1),0.0,12.039400100708008
+gene_ENSG00000264230,gene,log2(TPM+1),0.0,8.965200424194336
+gene_ENSG00000130294,gene,log2(TPM+1),0.0,8.605899810791016
+gene_ENSG00000115641,gene,log2(TPM+1),0.12430000305175781,9.516300201416016
+gene_ENSG00000069482,gene,log2(TPM+1),0.0,10.06779956817627
+gene_ENSG00000138795,gene,log2(TPM+1),0.0,10.13640022277832
+gene_ENSG00000167552,gene,log2(TPM+1),0.17630000412464142,11.968099594116211
+gene_ENSG00000112378,gene,log2(TPM+1),0.0,9.638799667358398
+gene_ENSG00000171346,gene,log2(TPM+1),0.0,11.707500457763672
+gene_ENSG00000162366,gene,log2(TPM+1),0.0,9.753299713134766
+gene_ENSG00000198848,gene,log2(TPM+1),0.0,11.944299697875977
+gene_ENSG00000175315,gene,log2(TPM+1),0.0,10.04259967803955
+gene_ENSG00000185222,gene,log2(TPM+1),0.0,9.920599937438965
+gene_ENSG00000149294,gene,log2(TPM+1),0.0,8.52400016784668
+gene_ENSG00000198692,gene,log2(TPM+1),0.0,8.284199714660645
+gene_ENSG00000105048,gene,log2(TPM+1),0.0,9.60569953918457
+gene_ENSG00000065361,gene,log2(TPM+1),0.028599999845027924,8.441499710083008
+gene_ENSG00000075223,gene,log2(TPM+1),0.0,9.125800132751465
+gene_ENSG00000167244,gene,log2(TPM+1),0.0,11.860099792480469
+gene_ENSG00000131435,gene,log2(TPM+1),0.0,8.86870002746582
+gene_ENSG00000076706,gene,log2(TPM+1),0.0,9.779899597167969
+gene_ENSG00000173267,gene,log2(TPM+1),0.0,10.203300476074219
+gene_ENSG00000046604,gene,log2(TPM+1),0.0,8.53909969329834
+gene_ENSG00000167755,gene,log2(TPM+1),0.0,10.963700294494629
+gene_ENSG00000105357,gene,log2(TPM+1),0.0,8.164799690246582
+gene_ENSG00000152952,gene,log2(TPM+1),0.0,9.534299850463867
+gene_ENSG00000112769,gene,log2(TPM+1),0.0,9.203300476074219
+gene_ENSG00000213401,gene,log2(TPM+1),0.0,7.402599811553955
+gene_ENSG00000177106,gene,log2(TPM+1),0.17630000412464142,9.408100128173828
+gene_ENSG00000006042,gene,log2(TPM+1),0.0,8.265399932861328
+gene_ENSG00000173801,gene,log2(TPM+1),0.028599999845027924,12.345100402832031
+gene_ENSG00000147381,gene,log2(TPM+1),0.0,10.174500465393066
+gene_ENSG00000011028,gene,log2(TPM+1),0.0,9.206199645996094
+gene_ENSG00000137693,gene,log2(TPM+1),0.0,9.139599800109863
+gene_ENSG00000165272,gene,log2(TPM+1),0.014399999752640724,10.263299942016602
+gene_ENSG00000060982,gene,log2(TPM+1),0.0,9.075900077819824
+gene_ENSG00000196611,gene,log2(TPM+1),0.0,13.314599990844727
+gene_ENSG00000082781,gene,log2(TPM+1),0.028599999845027924,9.47189998626709
+gene_ENSG00000187243,gene,log2(TPM+1),0.0,7.654900074005127
+gene_ENSG00000173432,gene,log2(TPM+1),0.0,12.472000122070312
+gene_ENSG00000168672,gene,log2(TPM+1),0.0,10.377599716186523
+gene_ENSG00000143416,gene,log2(TPM+1),0.0,10.350899696350098
+gene_ENSG00000182240,gene,log2(TPM+1),0.0,8.875499725341797
+gene_ENSG00000022267,gene,log2(TPM+1),0.0,10.106300354003906
+gene_ENSG00000090530,gene,log2(TPM+1),0.0,8.262800216674805
+gene_ENSG00000183853,gene,log2(TPM+1),0.0,7.866099834442139
+gene_ENSG00000129226,gene,log2(TPM+1),0.0,9.503499984741211
+gene_ENSG00000053747,gene,log2(TPM+1),0.0,9.6072998046875
+gene_ENSG00000211772,gene,log2(TPM+1),0.0,12.336199760437012
+gene_ENSG00000169442,gene,log2(TPM+1),0.0,10.713800430297852
+gene_ENSG00000113083,gene,log2(TPM+1),0.028599999845027924,10.434599876403809
+gene_ENSG00000007312,gene,log2(TPM+1),0.0,10.554400444030762
+gene_ENSG00000140416,gene,log2(TPM+1),0.014399999752640724,12.045000076293945
+gene_ENSG00000149573,gene,log2(TPM+1),0.0,8.486200332641602
+gene_ENSG00000085662,gene,log2(TPM+1),0.014399999752640724,11.878700256347656
+gene_ENSG00000074370,gene,log2(TPM+1),0.0,8.933799743652344
+gene_ENSG00000186847,gene,log2(TPM+1),0.0,12.97819995880127
+gene_ENSG00000090382,gene,log2(TPM+1),0.0,13.502699851989746
+gene_ENSG00000196549,gene,log2(TPM+1),0.0,9.630900382995605
+gene_ENSG00000124225,gene,log2(TPM+1),0.0,10.06659984588623
+gene_ENSG00000139329,gene,log2(TPM+1),0.0,10.478699684143066
+gene_ENSG00000172716,gene,log2(TPM+1),0.0,8.00409984588623
+gene_ENSG00000117122,gene,log2(TPM+1),0.0,9.21560001373291
+gene_ENSG00000088992,gene,log2(TPM+1),0.0,9.991000175476074
+gene_ENSG00000128591,gene,log2(TPM+1),0.0,8.498800277709961
+gene_ENSG00000145335,gene,log2(TPM+1),0.0,9.23490047454834
+gene_ENSG00000035862,gene,log2(TPM+1),0.0,9.723699569702148
+gene_ENSG00000115828,gene,log2(TPM+1),0.0,10.4822998046875
+gene_ENSG00000145623,gene,log2(TPM+1),0.0,8.602800369262695
+gene_ENSG00000102409,gene,log2(TPM+1),0.0,8.005499839782715
+gene_ENSG00000137726,gene,log2(TPM+1),0.0,8.877099990844727
+gene_ENSG00000109099,gene,log2(TPM+1),0.0,9.711600303649902
+gene_ENSG00000158164,gene,log2(TPM+1),0.0,9.051600456237793
+gene_ENSG00000164294,gene,log2(TPM+1),0.0,8.134300231933594
+gene_ENSG00000123338,gene,log2(TPM+1),0.0,9.024900436401367
+gene_ENSG00000134184,gene,log2(TPM+1),0.0,11.045999526977539
+gene_ENSG00000091136,gene,log2(TPM+1),0.28690001368522644,9.705599784851074
+gene_ENSG00000143851,gene,log2(TPM+1),0.0,8.286299705505371
+gene_ENSG00000124145,gene,log2(TPM+1),0.0,9.553999900817871
+gene_ENSG00000115232,gene,log2(TPM+1),0.0,9.219400405883789
+gene_ENSG00000117091,gene,log2(TPM+1),0.0,10.47920036315918
+gene_ENSG00000182718,gene,log2(TPM+1),0.2750000059604645,12.711099624633789
+gene_ENSG00000166147,gene,log2(TPM+1),0.028599999845027924,9.919400215148926
+gene_ENSG00000140937,gene,log2(TPM+1),0.0,9.229399681091309
+gene_ENSG00000183087,gene,log2(TPM+1),0.0,9.65060043334961
+gene_ENSG00000135821,gene,log2(TPM+1),0.0,11.403200149536133
+gene_ENSG00000132274,gene,log2(TPM+1),0.0,8.814299583435059
+gene_ENSG00000100604,gene,log2(TPM+1),0.0,13.545999526977539
+gene_ENSG00000161638,gene,log2(TPM+1),0.0,10.570899963378906
+gene_ENSG00000213402,gene,log2(TPM+1),0.0,9.762700080871582
+gene_ENSG00000114019,gene,log2(TPM+1),0.0,8.686100006103516
+gene_ENSG00000105388,gene,log2(TPM+1),0.0,10.309599876403809
+gene_ENSG00000124102,gene,log2(TPM+1),0.0,11.345100402832031
+gene_ENSG00000141526,gene,log2(TPM+1),0.4113999903202057,9.781700134277344
+gene_ENSG00000109255,gene,log2(TPM+1),0.0,10.138699531555176
+gene_ENSG00000117152,gene,log2(TPM+1),0.0,9.831899642944336
+gene_ENSG00000182871,gene,log2(TPM+1),0.0,8.763199806213379
+gene_ENSG00000132329,gene,log2(TPM+1),0.0,8.592900276184082
+gene_ENSG00000128283,gene,log2(TPM+1),0.0,8.163800239562988
+gene_ENSG00000121316,gene,log2(TPM+1),0.0,8.46310043334961
+gene_ENSG00000116285,gene,log2(TPM+1),0.0,10.530500411987305
+gene_ENSG00000106624,gene,log2(TPM+1),0.0,8.821200370788574
+gene_ENSG00000181649,gene,log2(TPM+1),0.0,9.496500015258789
+gene_ENSG00000018408,gene,log2(TPM+1),0.014399999752640724,9.397199630737305
+gene_ENSG00000260549,gene,log2(TPM+1),0.0,10.659799575805664
+gene_ENSG00000211445,gene,log2(TPM+1),0.028599999845027924,11.300800323486328
+gene_ENSG00000059804,gene,log2(TPM+1),0.0,10.362799644470215
+gene_ENSG00000164687,gene,log2(TPM+1),0.05660000070929527,11.296600341796875
+gene_ENSG00000100504,gene,log2(TPM+1),0.0,8.75879955291748
+gene_ENSG00000129038,gene,log2(TPM+1),0.0,9.804499626159668
+gene_ENSG00000143546,gene,log2(TPM+1),0.0,13.637200355529785
+gene_ENSG00000158825,gene,log2(TPM+1),0.0,9.262499809265137
+gene_ENSG00000131746,gene,log2(TPM+1),0.0,8.710599899291992
+gene_ENSG00000137965,gene,log2(TPM+1),0.0,9.345199584960938
+gene_ENSG00000160678,gene,log2(TPM+1),0.20160000026226044,11.078399658203125
+gene_ENSG00000099812,gene,log2(TPM+1),0.0,7.8572998046875
+gene_ENSG00000101955,gene,log2(TPM+1),0.0,8.568599700927734
+gene_ENSG00000104332,gene,log2(TPM+1),0.0,11.996299743652344
+gene_ENSG00000121552,gene,log2(TPM+1),0.0,9.589900016784668
+gene_ENSG00000090339,gene,log2(TPM+1),0.0,9.295900344848633
+gene_ENSG00000133134,gene,log2(TPM+1),0.0,8.457099914550781
+gene_ENSG00000117595,gene,log2(TPM+1),0.0,8.390899658203125
+gene_ENSG00000163814,gene,log2(TPM+1),0.0,8.239899635314941
+gene_ENSG00000082397,gene,log2(TPM+1),0.0,9.036600112915039
+gene_ENSG00000099250,gene,log2(TPM+1),0.0,8.690500259399414
+gene_ENSG00000083857,gene,log2(TPM+1),0.0,9.520700454711914
+gene_ENSG00000115884,gene,log2(TPM+1),0.0,12.483400344848633
+gene_ENSG00000164904,gene,log2(TPM+1),0.0,9.3503999710083
+gene_ENSG00000147872,gene,log2(TPM+1),0.0,10.04889965057373
+gene_ENSG00000115919,gene,log2(TPM+1),0.0,9.098999977111816
+gene_ENSG00000124785,gene,log2(TPM+1),0.0,9.59119987487793
+gene_ENSG00000182492,gene,log2(TPM+1),0.0,10.88640022277832
+gene_ENSG00000118508,gene,log2(TPM+1),0.0,8.723799705505371
+gene_ENSG00000139289,gene,log2(TPM+1),0.08410000056028366,8.788399696350098
+gene_ENSG00000160886,gene,log2(TPM+1),0.0,8.964099884033203
+gene_ENSG00000137648,gene,log2(TPM+1),0.0,9.026200294494629
+gene_ENSG00000149591,gene,log2(TPM+1),0.44359999895095825,11.924500465393066
+gene_ENSG00000166825,gene,log2(TPM+1),0.0,9.863100051879883
+gene_ENSG00000131002,gene,log2(TPM+1),0.0,6.8454999923706055
+gene_ENSG00000005001,gene,log2(TPM+1),0.0,8.532699584960938
+gene_ENSG00000111341,gene,log2(TPM+1),0.0,12.327099800109863
+gene_ENSG00000131016,gene,log2(TPM+1),0.014399999752640724,9.149399757385254
+gene_ENSG00000102854,gene,log2(TPM+1),0.0,9.813199996948242
+gene_ENSG00000064042,gene,log2(TPM+1),0.0,8.549400329589844
+gene_ENSG00000268606,gene,log2(TPM+1),0.0,6.904600143432617
+gene_ENSG00000116962,gene,log2(TPM+1),0.0,8.14210033416748
+gene_ENSG00000078596,gene,log2(TPM+1),0.0,12.208700180053711
+gene_ENSG00000197632,gene,log2(TPM+1),0.0,10.536800384521484
+gene_ENSG00000197043,gene,log2(TPM+1),0.0,9.265199661254883
+gene_ENSG00000100558,gene,log2(TPM+1),0.0,7.989799976348877
+gene_ENSG00000156113,gene,log2(TPM+1),0.0,8.828100204467773
+gene_ENSG00000116729,gene,log2(TPM+1),0.0,9.058699607849121
+gene_ENSG00000104267,gene,log2(TPM+1),0.0,10.242300033569336
+gene_ENSG00000275216,gene,log2(TPM+1),0.0,8.277999877929688
+gene_ENSG00000150938,gene,log2(TPM+1),0.0,9.168600082397461
+gene_ENSG00000164078,gene,log2(TPM+1),0.0,7.882299900054932
+gene_ENSG00000103490,gene,log2(TPM+1),0.0,8.441300392150879
+gene_ENSG00000130558,gene,log2(TPM+1),0.0,8.731599807739258
+gene_ENSG00000182195,gene,log2(TPM+1),0.0,7.091599941253662
+gene_ENSG00000081237,gene,log2(TPM+1),0.0,9.571599960327148
+gene_ENSG00000185499,gene,log2(TPM+1),0.09759999811649323,10.762900352478027
+gene_ENSG00000115363,gene,log2(TPM+1),0.0,7.395100116729736
+gene_ENSG00000100060,gene,log2(TPM+1),0.0,7.889500141143799
+gene_ENSG00000078399,gene,log2(TPM+1),0.0,8.420100212097168
+gene_ENSG00000174307,gene,log2(TPM+1),0.0,8.99779987335205
+gene_ENSG00000107438,gene,log2(TPM+1),0.0,11.267399787902832
+gene_ENSG00000102109,gene,log2(TPM+1),0.0,10.545900344848633
+gene_ENSG00000175274,gene,log2(TPM+1),0.0,9.839699745178223
+gene_ENSG00000100979,gene,log2(TPM+1),0.014399999752640724,9.075499534606934
+gene_ENSG00000134986,gene,log2(TPM+1),0.014399999752640724,11.286100387573242
+gene_ENSG00000223572,gene,log2(TPM+1),0.0,7.694200038909912
+gene_ENSG00000118971,gene,log2(TPM+1),0.0,8.747900009155273
+gene_ENSG00000185811,gene,log2(TPM+1),0.0,8.381500244140625
+gene_ENSG00000107796,gene,log2(TPM+1),0.0,12.300399780273438
+gene_ENSG00000141738,gene,log2(TPM+1),0.0,12.150300025939941
+gene_ENSG00000124942,gene,log2(TPM+1),0.028599999845027924,8.774200439453125
+gene_ENSG00000149257,gene,log2(TPM+1),0.0,11.818099975585938
+gene_ENSG00000176485,gene,log2(TPM+1),0.0,8.959400177001953
+gene_ENSG00000125378,gene,log2(TPM+1),0.0,10.211799621582031
+gene_ENSG00000142192,gene,log2(TPM+1),0.0,10.678099632263184
+gene_ENSG00000057019,gene,log2(TPM+1),0.0,9.915599822998047
+gene_ENSG00000134363,gene,log2(TPM+1),0.0,9.04640007019043
+gene_ENSG00000134516,gene,log2(TPM+1),0.0,7.725500106811523
+gene_ENSG00000121858,gene,log2(TPM+1),0.0,9.469300270080566
+gene_ENSG00000237289,gene,log2(TPM+1),0.0,7.881700038909912
+gene_ENSG00000172380,gene,log2(TPM+1),0.0,8.189399719238281
+gene_ENSG00000140945,gene,log2(TPM+1),0.0,8.616800308227539
+gene_ENSG00000134824,gene,log2(TPM+1),0.17630000412464142,10.249699592590332
+gene_ENSG00000173917,gene,log2(TPM+1),0.0,9.175800323486328
+gene_ENSG00000130592,gene,log2(TPM+1),0.0,10.478799819946289
+gene_ENSG00000170412,gene,log2(TPM+1),0.0,9.36460018157959
+gene_ENSG00000019549,gene,log2(TPM+1),0.0,7.826600074768066
+gene_ENSG00000115935,gene,log2(TPM+1),0.0,8.490400314331055
+gene_ENSG00000137962,gene,log2(TPM+1),0.0,8.653499603271484
+gene_ENSG00000089820,gene,log2(TPM+1),0.07039999961853027,9.18910026550293
+gene_ENSG00000198771,gene,log2(TPM+1),0.0,8.727999687194824
+gene_ENSG00000171401,gene,log2(TPM+1),0.0,11.88379955291748
+gene_ENSG00000103811,gene,log2(TPM+1),0.23880000412464142,10.661499977111816
+gene_ENSG00000072832,gene,log2(TPM+1),0.0,8.610799789428711
+gene_ENSG00000144810,gene,log2(TPM+1),0.0,9.562399864196777
+gene_ENSG00000268916,gene,log2(TPM+1),0.0,8.467700004577637
+gene_ENSG00000118257,gene,log2(TPM+1),0.0,8.783300399780273
+gene_ENSG00000168918,gene,log2(TPM+1),0.0,8.330100059509277
+gene_ENSG00000099284,gene,log2(TPM+1),0.0,8.52079963684082
+gene_ENSG00000010438,gene,log2(TPM+1),0.0,8.626899719238281
+gene_ENSG00000169604,gene,log2(TPM+1),0.0,10.450699806213379
+gene_ENSG00000181449,gene,log2(TPM+1),0.0,9.092000007629395
+gene_ENSG00000092969,gene,log2(TPM+1),0.0,8.297800064086914
+gene_ENSG00000125740,gene,log2(TPM+1),0.04259999841451645,9.735799789428711
+gene_ENSG00000102287,gene,log2(TPM+1),0.0,7.800000190734863
+gene_ENSG00000105894,gene,log2(TPM+1),0.0,8.666199684143066
+gene_ENSG00000186469,gene,log2(TPM+1),0.0,8.183500289916992
+gene_ENSG00000115963,gene,log2(TPM+1),0.0,8.999600410461426
+gene_ENSG00000105290,gene,log2(TPM+1),0.028599999845027924,9.657400131225586
+gene_ENSG00000133104,gene,log2(TPM+1),0.0,8.084600448608398
+gene_ENSG00000166165,gene,log2(TPM+1),0.36739999055862427,10.645700454711914
+gene_ENSG00000022556,gene,log2(TPM+1),0.0,9.464599609375
+gene_ENSG00000102554,gene,log2(TPM+1),0.04259999841451645,8.81659984588623
+gene_ENSG00000077782,gene,log2(TPM+1),0.04259999841451645,9.362899780273438
+gene_ENSG00000105472,gene,log2(TPM+1),0.0,10.0246000289917
+gene_ENSG00000104419,gene,log2(TPM+1),0.0,12.628299713134766
+gene_ENSG00000160200,gene,log2(TPM+1),0.0,8.367500305175781
+gene_ENSG00000164932,gene,log2(TPM+1),0.0,9.386099815368652
+gene_ENSG00000145247,gene,log2(TPM+1),0.0,9.737899780273438
+gene_ENSG00000104341,gene,log2(TPM+1),0.0,9.353400230407715
+gene_ENSG00000112559,gene,log2(TPM+1),0.0,8.375100135803223
+gene_ENSG00000198832,gene,log2(TPM+1),0.05660000070929527,8.375699996948242
+gene_ENSG00000127824,gene,log2(TPM+1),0.07039999961853027,9.223400115966797
+gene_ENSG00000101144,gene,log2(TPM+1),0.0,8.855199813842773
+gene_ENSG00000196628,gene,log2(TPM+1),0.0,8.419699668884277
+gene_ENSG00000164251,gene,log2(TPM+1),0.0,8.654199600219727
+gene_ENSG00000133816,gene,log2(TPM+1),0.0,9.926199913024902
+gene_ENSG00000111275,gene,log2(TPM+1),0.028599999845027924,8.73069953918457
+gene_ENSG00000258947,gene,log2(TPM+1),0.028599999845027924,9.515600204467773
+gene_ENSG00000091129,gene,log2(TPM+1),0.0,8.803299903869629
+gene_ENSG00000164647,gene,log2(TPM+1),0.0,8.736700057983398
+gene_ENSG00000204525,gene,log2(TPM+1),0.014399999752640724,12.069999694824219
+gene_ENSG00000186493,gene,log2(TPM+1),0.0,8.195300102233887
+gene_ENSG00000132688,gene,log2(TPM+1),0.0,8.946900367736816
+gene_ENSG00000163235,gene,log2(TPM+1),0.0,8.349699974060059
+gene_ENSG00000175567,gene,log2(TPM+1),0.0,9.792900085449219
+gene_ENSG00000128564,gene,log2(TPM+1),0.014399999752640724,12.019200325012207
+gene_ENSG00000101439,gene,log2(TPM+1),0.0,10.428000450134277
+gene_ENSG00000180818,gene,log2(TPM+1),0.0,7.498300075531006
+gene_ENSG00000236824,gene,log2(TPM+1),0.0,11.932299613952637
+gene_ENSG00000121413,gene,log2(TPM+1),0.0,7.790299892425537
+gene_ENSG00000128342,gene,log2(TPM+1),0.0,8.780400276184082
+gene_ENSG00000101000,gene,log2(TPM+1),0.014399999752640724,10.667499542236328
+gene_ENSG00000165025,gene,log2(TPM+1),0.0,7.756100177764893
+gene_ENSG00000166426,gene,log2(TPM+1),0.0,10.665499687194824
+gene_ENSG00000162458,gene,log2(TPM+1),0.0,7.644700050354004
+gene_ENSG00000118513,gene,log2(TPM+1),0.028599999845027924,9.760299682617188
+gene_ENSG00000169855,gene,log2(TPM+1),0.0,8.708399772644043
+gene_ENSG00000019186,gene,log2(TPM+1),0.0,10.283699989318848
+gene_ENSG00000160255,gene,log2(TPM+1),0.0,10.146200180053711
+gene_ENSG00000168243,gene,log2(TPM+1),0.0,9.131199836730957
+gene_ENSG00000168938,gene,log2(TPM+1),0.0,7.8566999435424805
+gene_ENSG00000110777,gene,log2(TPM+1),0.0,9.414600372314453
+gene_ENSG00000074527,gene,log2(TPM+1),0.0,9.140600204467773
+gene_ENSG00000104894,gene,log2(TPM+1),0.0,9.555700302124023
+gene_ENSG00000074410,gene,log2(TPM+1),0.0,8.737000465393066
+gene_ENSG00000148926,gene,log2(TPM+1),0.0,9.081600189208984
+gene_ENSG00000100342,gene,log2(TPM+1),0.0,9.800700187683105
+gene_ENSG00000101017,gene,log2(TPM+1),0.0,8.827500343322754
+gene_ENSG00000114405,gene,log2(TPM+1),0.0,7.622600078582764
+gene_ENSG00000189223,gene,log2(TPM+1),0.0,8.373499870300293
+gene_ENSG00000125538,gene,log2(TPM+1),0.0,10.906499862670898
+gene_ENSG00000269190,gene,log2(TPM+1),0.0,7.609099864959717
+gene_ENSG00000134954,gene,log2(TPM+1),0.0,9.8681001663208
+gene_ENSG00000130545,gene,log2(TPM+1),0.0,6.85890007019043
+gene_ENSG00000104177,gene,log2(TPM+1),0.0,8.185500144958496
+gene_ENSG00000133321,gene,log2(TPM+1),0.0,9.733699798583984
+gene_ENSG00000112655,gene,log2(TPM+1),0.014399999752640724,8.38539981842041
+gene_ENSG00000153292,gene,log2(TPM+1),0.0,8.696499824523926
+gene_ENSG00000197142,gene,log2(TPM+1),0.014399999752640724,8.414799690246582
+gene_ENSG00000092758,gene,log2(TPM+1),0.0,10.137900352478027
+gene_ENSG00000155066,gene,log2(TPM+1),0.0,8.175700187683105
+gene_ENSG00000160932,gene,log2(TPM+1),0.0,11.173199653625488
+gene_ENSG00000169554,gene,log2(TPM+1),0.0,7.317800045013428
+gene_ENSG00000154734,gene,log2(TPM+1),0.0,8.422699928283691
+gene_ENSG00000232527,gene,log2(TPM+1),0.0,7.939199924468994
+gene_ENSG00000162496,gene,log2(TPM+1),0.0,8.46399974822998
+gene_ENSG00000156298,gene,log2(TPM+1),0.0,9.628499984741211
+gene_ENSG00000157613,gene,log2(TPM+1),0.0,8.813899993896484
+gene_ENSG00000149557,gene,log2(TPM+1),0.0,9.171299934387207
+gene_ENSG00000126709,gene,log2(TPM+1),0.2630000114440918,12.862099647521973
+gene_ENSG00000130702,gene,log2(TPM+1),0.40049999952316284,9.91670036315918
+gene_ENSG00000139926,gene,log2(TPM+1),0.0,9.097399711608887
+gene_ENSG00000136244,gene,log2(TPM+1),0.0,11.421699523925781
+gene_ENSG00000120875,gene,log2(TPM+1),0.0,8.776100158691406
+gene_ENSG00000163923,gene,log2(TPM+1),0.0,8.204099655151367
+gene_ENSG00000185567,gene,log2(TPM+1),0.0,8.203200340270996
+gene_ENSG00000070087,gene,log2(TPM+1),0.12430000305175781,9.695500373840332
+gene_ENSG00000135269,gene,log2(TPM+1),0.0,9.784099578857422
+gene_ENSG00000003147,gene,log2(TPM+1),0.0,9.446900367736816
+gene_ENSG00000157168,gene,log2(TPM+1),0.0,9.196999549865723
+gene_ENSG00000122122,gene,log2(TPM+1),0.0,8.65060043334961
+gene_ENSG00000211677,gene,log2(TPM+1),0.0,14.748299598693848
+gene_ENSG00000087077,gene,log2(TPM+1),0.13750000298023224,8.518899917602539
+gene_ENSG00000156453,gene,log2(TPM+1),0.0,8.219499588012695
+gene_ENSG00000204642,gene,log2(TPM+1),0.0,9.40429973602295
+gene_ENSG00000102038,gene,log2(TPM+1),0.0,7.224100112915039
+gene_ENSG00000187653,gene,log2(TPM+1),0.0,7.6269001960754395
+gene_ENSG00000159164,gene,log2(TPM+1),0.014399999752640724,7.459199905395508
+gene_ENSG00000263873,gene,log2(TPM+1),0.0,11.202500343322754
+gene_ENSG00000000971,gene,log2(TPM+1),0.0,8.637999534606934
+gene_ENSG00000111679,gene,log2(TPM+1),0.028599999845027924,9.350199699401855
+gene_ENSG00000166086,gene,log2(TPM+1),0.0,7.63040018081665
+gene_ENSG00000118898,gene,log2(TPM+1),0.04259999841451645,7.865200042724609
+gene_ENSG00000120738,gene,log2(TPM+1),0.16349999606609344,9.957900047302246
+gene_ENSG00000012124,gene,log2(TPM+1),0.0,9.993000030517578
+gene_ENSG00000060718,gene,log2(TPM+1),0.0,11.336099624633789
+gene_ENSG00000158716,gene,log2(TPM+1),0.0,9.089900016784668
+gene_ENSG00000163131,gene,log2(TPM+1),0.028599999845027924,9.75469970703125
+gene_ENSG00000225783,gene,log2(TPM+1),0.0,9.244099617004395
+gene_ENSG00000149781,gene,log2(TPM+1),0.1889999955892563,8.316200256347656
+gene_ENSG00000184867,gene,log2(TPM+1),0.0,7.468400001525879
+gene_ENSG00000132437,gene,log2(TPM+1),0.0,10.335599899291992
+gene_ENSG00000144476,gene,log2(TPM+1),0.0,8.937700271606445
+gene_ENSG00000261040,gene,log2(TPM+1),0.0,9.154899597167969
+gene_ENSG00000155849,gene,log2(TPM+1),0.0,7.713799953460693
+gene_ENSG00000169174,gene,log2(TPM+1),0.0,8.159199714660645
+gene_ENSG00000126890,gene,log2(TPM+1),0.0,8.73330020904541
+gene_ENSG00000139318,gene,log2(TPM+1),0.028599999845027924,9.921699523925781
+gene_ENSG00000168528,gene,log2(TPM+1),0.04259999841451645,9.10669994354248
+gene_ENSG00000138061,gene,log2(TPM+1),0.0,8.766599655151367
+gene_ENSG00000176014,gene,log2(TPM+1),0.3785000145435333,10.068599700927734
+gene_ENSG00000137673,gene,log2(TPM+1),0.0,11.155099868774414
+gene_ENSG00000100473,gene,log2(TPM+1),0.0,8.355600357055664
+gene_ENSG00000182107,gene,log2(TPM+1),0.0,7.763899803161621
+gene_ENSG00000101194,gene,log2(TPM+1),0.0,7.44189977645874
+gene_ENSG00000182272,gene,log2(TPM+1),0.0,7.00600004196167
+gene_ENSG00000103067,gene,log2(TPM+1),0.04259999841451645,7.109300136566162
+gene_ENSG00000116016,gene,log2(TPM+1),0.028599999845027924,8.843899726867676
+gene_ENSG00000106066,gene,log2(TPM+1),0.0,8.203499794006348
+gene_ENSG00000086289,gene,log2(TPM+1),0.0,8.221199989318848
+gene_ENSG00000089199,gene,log2(TPM+1),0.0,11.358200073242188
+gene_ENSG00000142552,gene,log2(TPM+1),0.0,9.513400077819824
+gene_ENSG00000021355,gene,log2(TPM+1),0.028599999845027924,11.125300407409668
+gene_ENSG00000117114,gene,log2(TPM+1),0.0,8.283499717712402
+gene_ENSG00000104814,gene,log2(TPM+1),0.028599999845027924,8.516300201416016
+gene_ENSG00000077420,gene,log2(TPM+1),0.0,7.790500164031982
+gene_ENSG00000115339,gene,log2(TPM+1),0.014399999752640724,7.379700183868408
+gene_ENSG00000163661,gene,log2(TPM+1),0.0,11.712699890136719
+gene_ENSG00000213626,gene,log2(TPM+1),0.0,9.711799621582031
+gene_ENSG00000166482,gene,log2(TPM+1),0.0,10.681500434875488
+gene_ENSG00000114200,gene,log2(TPM+1),0.0,10.443400382995605
+gene_ENSG00000071967,gene,log2(TPM+1),0.0,8.562800407409668
+gene_ENSG00000129514,gene,log2(TPM+1),0.0,8.052200317382812
+gene_ENSG00000159403,gene,log2(TPM+1),0.014399999752640724,9.903499603271484
+gene_ENSG00000197471,gene,log2(TPM+1),0.0,8.381999969482422
+gene_ENSG00000144366,gene,log2(TPM+1),0.0,8.232000350952148
+gene_ENSG00000124882,gene,log2(TPM+1),0.0,8.518199920654297
+gene_ENSG00000164237,gene,log2(TPM+1),0.0,7.71750020980835
+gene_ENSG00000203499,gene,log2(TPM+1),0.0,7.298600196838379
+gene_ENSG00000132170,gene,log2(TPM+1),0.0,7.393199920654297
+gene_ENSG00000117318,gene,log2(TPM+1),0.0,10.64840030670166
+gene_ENSG00000170571,gene,log2(TPM+1),0.0,8.19629955291748
+gene_ENSG00000127920,gene,log2(TPM+1),0.0,8.292200088500977
+gene_ENSG00000153071,gene,log2(TPM+1),0.0,9.110799789428711
+gene_ENSG00000157601,gene,log2(TPM+1),0.0,10.058099746704102
+gene_ENSG00000092929,gene,log2(TPM+1),0.05660000070929527,8.038900375366211
+gene_ENSG00000197457,gene,log2(TPM+1),0.12430000305175781,8.6899995803833
+gene_ENSG00000063660,gene,log2(TPM+1),0.04259999841451645,8.802000045776367
+gene_ENSG00000132965,gene,log2(TPM+1),0.0,10.182600021362305
+gene_ENSG00000023445,gene,log2(TPM+1),0.0,8.924400329589844
+gene_ENSG00000182534,gene,log2(TPM+1),0.04259999841451645,10.463500022888184
+gene_ENSG00000104783,gene,log2(TPM+1),0.0,8.595199584960938
+gene_ENSG00000129451,gene,log2(TPM+1),0.0,9.46150016784668
+gene_ENSG00000179344,gene,log2(TPM+1),0.0,10.359999656677246
+gene_ENSG00000111716,gene,log2(TPM+1),0.0,12.017499923706055
+gene_ENSG00000118515,gene,log2(TPM+1),0.07039999961853027,9.463899612426758
+gene_ENSG00000073792,gene,log2(TPM+1),0.0,7.672999858856201
+gene_ENSG00000275215,gene,log2(TPM+1),0.0,15.67770004272461
+gene_ENSG00000168421,gene,log2(TPM+1),0.0,8.012700080871582
+gene_ENSG00000110811,gene,log2(TPM+1),0.0,7.513000011444092
+gene_ENSG00000148798,gene,log2(TPM+1),0.0,7.6371002197265625
+gene_ENSG00000178860,gene,log2(TPM+1),0.0,9.731200218200684
+gene_ENSG00000158747,gene,log2(TPM+1),0.0,9.48550033569336
+gene_ENSG00000181104,gene,log2(TPM+1),0.0,9.354299545288086
+gene_ENSG00000160862,gene,log2(TPM+1),0.0,10.488900184631348
+gene_ENSG00000055163,gene,log2(TPM+1),0.014399999752640724,8.645299911499023
+gene_ENSG00000095739,gene,log2(TPM+1),0.0,8.590499877929688
+gene_ENSG00000224078,gene,log2(TPM+1),0.0,8.007399559020996
+gene_ENSG00000139352,gene,log2(TPM+1),0.0,10.19320011138916
+gene_ENSG00000083307,gene,log2(TPM+1),0.0,6.405300140380859
+gene_ENSG00000137265,gene,log2(TPM+1),0.0,8.963399887084961
+gene_ENSG00000108622,gene,log2(TPM+1),0.0,9.119600296020508
+gene_ENSG00000189171,gene,log2(TPM+1),0.5558000206947327,10.61520004272461
+gene_ENSG00000122691,gene,log2(TPM+1),0.0,8.44320011138916
+gene_ENSG00000278233,gene,log2(TPM+1),0.0,15.356200218200684
+gene_ENSG00000151702,gene,log2(TPM+1),0.0,7.517000198364258
+gene_ENSG00000136286,gene,log2(TPM+1),0.0,9.236200332641602
+gene_ENSG00000007038,gene,log2(TPM+1),0.0,8.020099639892578
+gene_ENSG00000168743,gene,log2(TPM+1),0.0,8.922900199890137
+gene_ENSG00000159217,gene,log2(TPM+1),0.0,7.880000114440918
+gene_ENSG00000162545,gene,log2(TPM+1),0.0,7.754700183868408
+gene_ENSG00000150540,gene,log2(TPM+1),0.0,7.3383002281188965
+gene_ENSG00000188910,gene,log2(TPM+1),0.0,7.191199779510498
+gene_ENSG00000039560,gene,log2(TPM+1),0.0,8.558199882507324
+gene_ENSG00000026559,gene,log2(TPM+1),0.0,8.651300430297852
+gene_ENSG00000143545,gene,log2(TPM+1),0.05660000070929527,8.92590045928955
+gene_ENSG00000140682,gene,log2(TPM+1),0.0,7.978300094604492
+gene_ENSG00000204381,gene,log2(TPM+1),0.0,8.06309986114502
+gene_ENSG00000176907,gene,log2(TPM+1),0.0,9.51830005645752
+gene_ENSG00000183696,gene,log2(TPM+1),0.0,11.22819995880127
+gene_ENSG00000119865,gene,log2(TPM+1),0.0,7.038899898529053
+gene_ENSG00000131620,gene,log2(TPM+1),0.0,9.441699981689453
+gene_ENSG00000106537,gene,log2(TPM+1),0.0,9.58530044555664
+gene_ENSG00000135144,gene,log2(TPM+1),0.0,9.151399612426758
+gene_ENSG00000089127,gene,log2(TPM+1),0.0,9.810500144958496
+gene_ENSG00000107485,gene,log2(TPM+1),0.0,9.022899627685547
+gene_ENSG00000075340,gene,log2(TPM+1),0.0,7.669400215148926
+gene_ENSG00000137868,gene,log2(TPM+1),0.0,9.188599586486816
+gene_ENSG00000164741,gene,log2(TPM+1),0.0,8.382200241088867
+gene_ENSG00000086730,gene,log2(TPM+1),0.15060000121593475,9.129199981689453
+gene_ENSG00000173404,gene,log2(TPM+1),0.0,10.978400230407715
+gene_ENSG00000137752,gene,log2(TPM+1),0.0,8.233099937438965
+gene_ENSG00000188933,gene,log2(TPM+1),0.0,8.170299530029297
+gene_ENSG00000091409,gene,log2(TPM+1),0.028599999845027924,9.610799789428711
+gene_ENSG00000180921,gene,log2(TPM+1),0.0,7.28849983215332
+gene_ENSG00000167754,gene,log2(TPM+1),0.0,10.999600410461426
+gene_ENSG00000196684,gene,log2(TPM+1),0.0,9.220000267028809
+gene_ENSG00000198053,gene,log2(TPM+1),0.0,8.508000373840332
+gene_ENSG00000186517,gene,log2(TPM+1),0.04259999841451645,7.86359977722168
+gene_ENSG00000141968,gene,log2(TPM+1),0.0,6.710100173950195
+gene_ENSG00000147689,gene,log2(TPM+1),0.0,7.936600208282471
+gene_ENSG00000142949,gene,log2(TPM+1),0.0,10.011199951171875
+gene_ENSG00000144824,gene,log2(TPM+1),0.0,8.586700439453125
+gene_ENSG00000162733,gene,log2(TPM+1),0.028599999845027924,8.334199905395508
+gene_ENSG00000112414,gene,log2(TPM+1),0.0,8.107000350952148
+gene_ENSG00000160789,gene,log2(TPM+1),0.25099998712539673,10.479000091552734
+gene_ENSG00000136193,gene,log2(TPM+1),0.0,8.609999656677246
+gene_ENSG00000087494,gene,log2(TPM+1),0.0,10.369199752807617
+gene_ENSG00000152137,gene,log2(TPM+1),0.0,8.962800025939941
+gene_ENSG00000182326,gene,log2(TPM+1),0.11100000143051147,9.906999588012695
+gene_ENSG00000186340,gene,log2(TPM+1),0.0,10.878299713134766
+gene_ENSG00000205403,gene,log2(TPM+1),0.0,8.392999649047852
+gene_ENSG00000188042,gene,log2(TPM+1),0.0,9.126799583435059
+gene_ENSG00000122641,gene,log2(TPM+1),0.0,9.722999572753906
+gene_ENSG00000136830,gene,log2(TPM+1),0.0,8.967100143432617
+gene_ENSG00000114631,gene,log2(TPM+1),0.014399999752640724,8.015199661254883
+gene_ENSG00000205542,gene,log2(TPM+1),0.07039999961853027,14.471199989318848
+gene_ENSG00000143153,gene,log2(TPM+1),0.15060000121593475,10.204099655151367
+gene_ENSG00000232677,gene,log2(TPM+1),0.0,8.024800300598145
+gene_ENSG00000151715,gene,log2(TPM+1),0.0,7.661399841308594
+gene_ENSG00000106538,gene,log2(TPM+1),0.0,11.573200225830078
+gene_ENSG00000202538,gene,log2(TPM+1),0.0,11.724200248718262
+gene_ENSG00000205517,gene,log2(TPM+1),0.0,8.200300216674805
+gene_ENSG00000268621,gene,log2(TPM+1),0.0,8.57859992980957
+gene_ENSG00000109854,gene,log2(TPM+1),0.0,8.448200225830078
+gene_ENSG00000127990,gene,log2(TPM+1),0.0,8.764399528503418
+gene_ENSG00000100721,gene,log2(TPM+1),0.0,10.826399803161621
+gene_ENSG00000143369,gene,log2(TPM+1),0.13750000298023224,9.486900329589844
+gene_ENSG00000184613,gene,log2(TPM+1),0.0,9.358699798583984
+gene_ENSG00000158089,gene,log2(TPM+1),0.0,7.8394999504089355
+gene_ENSG00000115956,gene,log2(TPM+1),0.0,10.09589958190918
+gene_ENSG00000255248,gene,log2(TPM+1),0.0,8.477499961853027
+gene_ENSG00000168899,gene,log2(TPM+1),0.0,8.453900337219238
+gene_ENSG00000168461,gene,log2(TPM+1),0.0,8.193699836730957
+gene_ENSG00000167880,gene,log2(TPM+1),0.0,7.019400119781494
+gene_ENSG00000185630,gene,log2(TPM+1),0.0,7.470200061798096
+gene_ENSG00000140968,gene,log2(TPM+1),0.0,9.529800415039062
+gene_ENSG00000240065,gene,log2(TPM+1),0.0,8.739899635314941
+gene_ENSG00000250722,gene,log2(TPM+1),0.0,9.391300201416016
+gene_ENSG00000235174,gene,log2(TPM+1),0.0,12.192399978637695
+gene_ENSG00000104327,gene,log2(TPM+1),0.0,10.272199630737305
+gene_ENSG00000131771,gene,log2(TPM+1),0.0,11.880999565124512
+gene_ENSG00000106211,gene,log2(TPM+1),0.07039999961853027,12.092399597167969
+gene_ENSG00000166922,gene,log2(TPM+1),0.04259999841451645,10.402600288391113
+gene_ENSG00000132561,gene,log2(TPM+1),0.028599999845027924,9.111900329589844
+gene_ENSG00000188549,gene,log2(TPM+1),0.014399999752640724,7.714200019836426
+gene_ENSG00000166173,gene,log2(TPM+1),0.0,8.34280014038086
+gene_ENSG00000136490,gene,log2(TPM+1),0.13750000298023224,8.855500221252441
+gene_ENSG00000160182,gene,log2(TPM+1),0.0,12.73799991607666
+gene_ENSG00000124839,gene,log2(TPM+1),0.0,7.634399890899658
+gene_ENSG00000156535,gene,log2(TPM+1),0.0,7.675600051879883
+gene_ENSG00000122642,gene,log2(TPM+1),0.07039999961853027,9.8681001663208
+gene_ENSG00000196735,gene,log2(TPM+1),0.0,10.722200393676758
+gene_ENSG00000168077,gene,log2(TPM+1),0.0,9.244199752807617
+gene_ENSG00000169583,gene,log2(TPM+1),0.0,10.10260009765625
+gene_ENSG00000259207,gene,log2(TPM+1),0.0,8.4399995803833
+gene_ENSG00000125398,gene,log2(TPM+1),0.0,7.756700038909912
+gene_ENSG00000271121,gene,log2(TPM+1),0.0,7.288400173187256
+gene_ENSG00000170485,gene,log2(TPM+1),0.0,7.689000129699707
+gene_ENSG00000111335,gene,log2(TPM+1),0.0,9.198100090026855
+gene_ENSG00000131094,gene,log2(TPM+1),0.0,9.247900009155273
+gene_ENSG00000130208,gene,log2(TPM+1),0.0,11.805000305175781
+gene_ENSG00000135750,gene,log2(TPM+1),0.0,7.480299949645996
+gene_ENSG00000132639,gene,log2(TPM+1),0.0,7.910799980163574
+gene_ENSG00000116132,gene,log2(TPM+1),0.0,8.854000091552734
+gene_ENSG00000160307,gene,log2(TPM+1),0.0,11.98390007019043
+gene_ENSG00000183305,gene,log2(TPM+1),0.0,6.851399898529053
+gene_ENSG00000129455,gene,log2(TPM+1),0.0,8.489500045776367
+gene_ENSG00000148180,gene,log2(TPM+1),0.17630000412464142,10.561200141906738
+gene_ENSG00000137501,gene,log2(TPM+1),0.04259999841451645,8.54740047454834
+gene_ENSG00000173482,gene,log2(TPM+1),0.0,7.900400161743164
+gene_ENSG00000187688,gene,log2(TPM+1),0.0,7.473400115966797
+gene_ENSG00000132530,gene,log2(TPM+1),0.0,8.338600158691406
+gene_ENSG00000166250,gene,log2(TPM+1),0.0,7.9679999351501465
+gene_ENSG00000081277,gene,log2(TPM+1),0.0,10.26099967956543
+gene_ENSG00000162909,gene,log2(TPM+1),0.07039999961853027,9.406499862670898
+gene_ENSG00000188153,gene,log2(TPM+1),0.0,9.228599548339844
+gene_ENSG00000099864,gene,log2(TPM+1),0.0,7.522299766540527
+gene_ENSG00000166503,gene,log2(TPM+1),0.0,8.071599960327148
+gene_ENSG00000114251,gene,log2(TPM+1),0.0,8.210200309753418
+gene_ENSG00000241484,gene,log2(TPM+1),0.0,6.757199764251709
+gene_ENSG00000116157,gene,log2(TPM+1),0.0,6.6697001457214355
+gene_ENSG00000168961,gene,log2(TPM+1),0.0,8.80720043182373
+gene_ENSG00000071575,gene,log2(TPM+1),0.0,9.533100128173828
+gene_ENSG00000166770,gene,log2(TPM+1),0.0,7.05019998550415
+gene_ENSG00000139278,gene,log2(TPM+1),0.11100000143051147,8.599499702453613
+gene_ENSG00000124570,gene,log2(TPM+1),0.0,9.229100227355957
+gene_ENSG00000073849,gene,log2(TPM+1),0.0,9.545100212097168
+gene_ENSG00000015285,gene,log2(TPM+1),0.028599999845027924,7.9120001792907715
+gene_ENSG00000244306,gene,log2(TPM+1),0.0,7.9415998458862305
+gene_ENSG00000104870,gene,log2(TPM+1),0.0,10.65839958190918
+gene_ENSG00000047457,gene,log2(TPM+1),0.0,8.88860034942627
+gene_ENSG00000133048,gene,log2(TPM+1),0.0,11.447199821472168
+gene_ENSG00000066468,gene,log2(TPM+1),0.0,12.02280044555664
+gene_ENSG00000067445,gene,log2(TPM+1),0.0,7.4959001541137695
+gene_ENSG00000128641,gene,log2(TPM+1),0.0,8.492600440979004
+gene_ENSG00000085117,gene,log2(TPM+1),0.0,9.934200286865234
+gene_ENSG00000075884,gene,log2(TPM+1),0.0,8.850799560546875
+gene_ENSG00000107281,gene,log2(TPM+1),0.0,8.110600471496582
+gene_ENSG00000197261,gene,log2(TPM+1),0.0,8.46030044555664
+gene_ENSG00000156510,gene,log2(TPM+1),0.0,8.239399909973145
+gene_ENSG00000157483,gene,log2(TPM+1),0.08410000056028366,8.742300033569336
+gene_ENSG00000135111,gene,log2(TPM+1),0.0,8.634400367736816
+gene_ENSG00000206503,gene,log2(TPM+1),0.04259999841451645,12.17710018157959
+gene_ENSG00000114270,gene,log2(TPM+1),0.13750000298023224,8.654800415039062
+gene_ENSG00000158321,gene,log2(TPM+1),0.0,7.306399822235107
+gene_ENSG00000159167,gene,log2(TPM+1),0.0,9.85569953918457
+gene_ENSG00000163362,gene,log2(TPM+1),0.0,8.132800102233887
+gene_ENSG00000065534,gene,log2(TPM+1),0.05660000070929527,8.53689956665039
+gene_ENSG00000104611,gene,log2(TPM+1),0.0,7.7652997970581055
+gene_ENSG00000010810,gene,log2(TPM+1),0.014399999752640724,8.93809986114502
+gene_ENSG00000251381,gene,log2(TPM+1),0.0,7.905700206756592
+gene_ENSG00000240184,gene,log2(TPM+1),0.014399999752640724,9.352899551391602
+gene_ENSG00000110031,gene,log2(TPM+1),0.25099998712539673,8.705900192260742
+gene_ENSG00000145431,gene,log2(TPM+1),0.0,8.05780029296875
+gene_ENSG00000188064,gene,log2(TPM+1),0.0,7.307700157165527
+gene_ENSG00000140859,gene,log2(TPM+1),0.08410000056028366,8.290900230407715
+gene_ENSG00000074416,gene,log2(TPM+1),0.014399999752640724,8.65820026397705
+gene_ENSG00000204580,gene,log2(TPM+1),0.028599999845027924,9.442099571228027
+gene_ENSG00000132718,gene,log2(TPM+1),0.0,7.9008002281188965
+gene_ENSG00000132185,gene,log2(TPM+1),0.0,9.377300262451172
+gene_ENSG00000060558,gene,log2(TPM+1),0.0,7.6290998458862305
+gene_ENSG00000145555,gene,log2(TPM+1),0.0,8.746100425720215
+gene_ENSG00000142273,gene,log2(TPM+1),0.0,6.665999889373779
+gene_ENSG00000196730,gene,log2(TPM+1),0.0,8.073200225830078
+gene_ENSG00000010671,gene,log2(TPM+1),0.0,7.663599967956543
+gene_ENSG00000175183,gene,log2(TPM+1),0.014399999752640724,8.655799865722656
+gene_ENSG00000163694,gene,log2(TPM+1),0.0,6.889200210571289
+gene_ENSG00000134247,gene,log2(TPM+1),0.0,8.451700210571289
+gene_ENSG00000105419,gene,log2(TPM+1),0.0,7.291800022125244
+gene_ENSG00000074181,gene,log2(TPM+1),0.0,9.410499572753906
+gene_ENSG00000179348,gene,log2(TPM+1),0.0,9.692500114440918
+gene_ENSG00000137767,gene,log2(TPM+1),0.0,8.842900276184082
+gene_ENSG00000078018,gene,log2(TPM+1),0.0,8.543700218200684
+gene_ENSG00000085733,gene,log2(TPM+1),0.028599999845027924,11.601300239562988
+gene_ENSG00000188677,gene,log2(TPM+1),0.0,8.281800270080566
+gene_ENSG00000278189,gene,log2(TPM+1),0.0,15.39799976348877
+gene_ENSG00000125618,gene,log2(TPM+1),0.0,10.415599822998047
+gene_ENSG00000156738,gene,log2(TPM+1),0.0,11.491399765014648
+gene_ENSG00000175745,gene,log2(TPM+1),0.0,8.937600135803223
+gene_ENSG00000198417,gene,log2(TPM+1),0.0,10.979100227355957
+gene_ENSG00000105137,gene,log2(TPM+1),0.0,6.499199867248535
+gene_ENSG00000204472,gene,log2(TPM+1),0.0,10.611900329589844
+gene_ENSG00000131378,gene,log2(TPM+1),0.05660000070929527,8.48859977722168
+gene_ENSG00000265972,gene,log2(TPM+1),0.0,11.247099876403809
+gene_ENSG00000218336,gene,log2(TPM+1),0.0,7.59060001373291
+gene_ENSG00000197635,gene,log2(TPM+1),0.0,9.133500099182129
+gene_ENSG00000117020,gene,log2(TPM+1),0.0,8.231599807739258
+gene_ENSG00000186832,gene,log2(TPM+1),0.0,9.96560001373291
+gene_ENSG00000277443,gene,log2(TPM+1),0.0,8.263099670410156
+gene_ENSG00000184916,gene,log2(TPM+1),0.0,7.941999912261963
+gene_ENSG00000057294,gene,log2(TPM+1),0.0,7.107900142669678
+gene_ENSG00000020633,gene,log2(TPM+1),0.0,7.896999835968018
+gene_ENSG00000254285,gene,log2(TPM+1),0.0,8.064499855041504
+gene_ENSG00000178773,gene,log2(TPM+1),0.0,7.922599792480469
+gene_ENSG00000197614,gene,log2(TPM+1),0.0,9.655200004577637
+gene_ENSG00000187634,gene,log2(TPM+1),0.0,8.397899627685547
+gene_ENSG00000103855,gene,log2(TPM+1),0.0,8.022700309753418
+gene_ENSG00000006118,gene,log2(TPM+1),0.0,9.070899963378906
+gene_ENSG00000185551,gene,log2(TPM+1),0.0,8.69320011138916
+gene_ENSG00000250786,gene,log2(TPM+1),0.0,7.356800079345703
+gene_ENSG00000198286,gene,log2(TPM+1),0.0,8.13479995727539
+gene_ENSG00000069011,gene,log2(TPM+1),0.0,8.749699592590332
+gene_ENSG00000048740,gene,log2(TPM+1),0.0,7.22790002822876
+gene_ENSG00000170477,gene,log2(TPM+1),0.0,12.085200309753418
+gene_ENSG00000204264,gene,log2(TPM+1),0.0,8.864100456237793
+gene_ENSG00000178826,gene,log2(TPM+1),0.0,7.6691999435424805
+gene_ENSG00000140379,gene,log2(TPM+1),0.0,9.351900100708008
+gene_ENSG00000162878,gene,log2(TPM+1),0.0,9.495499610900879
+gene_ENSG00000261857,gene,log2(TPM+1),0.0,10.057900428771973
+gene_ENSG00000002586,gene,log2(TPM+1),0.028599999845027924,11.599200248718262
+gene_ENSG00000196954,gene,log2(TPM+1),0.0,9.982500076293945
+gene_ENSG00000213654,gene,log2(TPM+1),0.15060000121593475,8.003999710083008
+gene_ENSG00000125144,gene,log2(TPM+1),0.0,12.2608003616333
+gene_ENSG00000164120,gene,log2(TPM+1),0.0,10.139800071716309
+gene_ENSG00000121310,gene,log2(TPM+1),0.0,7.760799884796143
+gene_ENSG00000179750,gene,log2(TPM+1),0.0,7.802599906921387
+gene_ENSG00000143333,gene,log2(TPM+1),0.0,9.095800399780273
+gene_ENSG00000186522,gene,log2(TPM+1),0.0,8.163999557495117
+gene_ENSG00000184371,gene,log2(TPM+1),0.0,9.050600051879883
+gene_ENSG00000173702,gene,log2(TPM+1),0.0,9.882699966430664
+gene_ENSG00000099256,gene,log2(TPM+1),0.0,7.0665998458862305
+gene_ENSG00000132429,gene,log2(TPM+1),0.0,7.318900108337402
+gene_ENSG00000115468,gene,log2(TPM+1),0.0,9.763999938964844
+gene_ENSG00000173210,gene,log2(TPM+1),0.0,7.533599853515625
+gene_ENSG00000116774,gene,log2(TPM+1),0.0,9.927900314331055
+gene_ENSG00000240694,gene,log2(TPM+1),0.0,7.281700134277344
+gene_ENSG00000183486,gene,log2(TPM+1),0.0,7.723299980163574
+gene_ENSG00000164825,gene,log2(TPM+1),0.0,12.347999572753906
+gene_ENSG00000169169,gene,log2(TPM+1),0.0,7.15939998626709
+gene_ENSG00000163735,gene,log2(TPM+1),0.0,12.592900276184082
+gene_ENSG00000167815,gene,log2(TPM+1),0.07039999961853027,10.303299903869629
+gene_ENSG00000164171,gene,log2(TPM+1),0.0,7.946700096130371
+gene_ENSG00000134590,gene,log2(TPM+1),0.0,8.649200439453125
+gene_ENSG00000225972,gene,log2(TPM+1),0.38960000872612,12.634499549865723
+gene_ENSG00000134874,gene,log2(TPM+1),0.0,6.827899932861328
+gene_ENSG00000068831,gene,log2(TPM+1),0.0,8.949799537658691
+gene_ENSG00000227036,gene,log2(TPM+1),0.014399999752640724,8.328700065612793
+gene_ENSG00000157992,gene,log2(TPM+1),0.07039999961853027,8.12030029296875
+gene_ENSG00000166780,gene,log2(TPM+1),0.014399999752640724,8.250100135803223
+gene_ENSG00000225210,gene,log2(TPM+1),0.0,8.20300006866455
+gene_ENSG00000072195,gene,log2(TPM+1),0.0,7.388999938964844
+gene_ENSG00000079257,gene,log2(TPM+1),0.0,9.148599624633789
+gene_ENSG00000249992,gene,log2(TPM+1),0.0,10.165300369262695
+gene_ENSG00000182162,gene,log2(TPM+1),0.0,7.780399799346924
+gene_ENSG00000243566,gene,log2(TPM+1),0.014399999752640724,9.86460018157959
+gene_ENSG00000102243,gene,log2(TPM+1),0.0,8.917900085449219
+gene_ENSG00000108511,gene,log2(TPM+1),0.0,8.298399925231934
+gene_ENSG00000124006,gene,log2(TPM+1),0.0,8.093799591064453
+gene_ENSG00000213366,gene,log2(TPM+1),0.0,10.043600082397461
+gene_ENSG00000139737,gene,log2(TPM+1),0.0,8.103599548339844
+gene_ENSG00000099282,gene,log2(TPM+1),0.0,8.28320026397705
+gene_ENSG00000110195,gene,log2(TPM+1),0.0,10.697199821472168
+gene_ENSG00000127831,gene,log2(TPM+1),0.0,9.378199577331543
+gene_ENSG00000211679,gene,log2(TPM+1),0.0,15.13539981842041
+gene_ENSG00000073282,gene,log2(TPM+1),0.0,9.533100128173828
+gene_ENSG00000277586,gene,log2(TPM+1),0.0,8.302599906921387
+gene_ENSG00000140545,gene,log2(TPM+1),0.014399999752640724,11.432600021362305
+gene_ENSG00000105426,gene,log2(TPM+1),0.0,7.1793999671936035
+gene_ENSG00000167693,gene,log2(TPM+1),0.014399999752640724,8.25529956817627
+gene_ENSG00000133110,gene,log2(TPM+1),0.0,13.210200309753418
+gene_ENSG00000175832,gene,log2(TPM+1),0.014399999752640724,10.795999526977539
+gene_ENSG00000075461,gene,log2(TPM+1),0.0,8.48270034790039
+gene_ENSG00000180543,gene,log2(TPM+1),0.0,6.578499794006348
+gene_ENSG00000129675,gene,log2(TPM+1),0.0,8.388799667358398
+gene_ENSG00000146242,gene,log2(TPM+1),0.0,7.954100131988525
+gene_ENSG00000168994,gene,log2(TPM+1),0.0,7.172500133514404
+gene_ENSG00000115738,gene,log2(TPM+1),0.45419999957084656,11.162199974060059
+gene_ENSG00000170689,gene,log2(TPM+1),0.0,8.309599876403809
+gene_ENSG00000106991,gene,log2(TPM+1),0.05660000070929527,8.462400436401367
+gene_ENSG00000127955,gene,log2(TPM+1),0.0,8.450400352478027
+gene_ENSG00000198502,gene,log2(TPM+1),0.0,10.293800354003906
+gene_ENSG00000157851,gene,log2(TPM+1),0.0,7.853099822998047
+gene_ENSG00000182795,gene,log2(TPM+1),0.0,7.819200038909912
+gene_ENSG00000243509,gene,log2(TPM+1),0.0,9.326199531555176
+gene_ENSG00000101460,gene,log2(TPM+1),0.0,7.884099960327148
+gene_ENSG00000137203,gene,log2(TPM+1),0.0,7.786399841308594
+gene_ENSG00000234456,gene,log2(TPM+1),0.0,6.825699806213379
+gene_ENSG00000173706,gene,log2(TPM+1),0.0,9.391900062561035
+gene_ENSG00000188290,gene,log2(TPM+1),0.0,7.975599765777588
+gene_ENSG00000126878,gene,log2(TPM+1),0.014399999752640724,8.642399787902832
+gene_ENSG00000011422,gene,log2(TPM+1),0.0,9.001500129699707
+gene_ENSG00000103187,gene,log2(TPM+1),0.0,10.715800285339355
+gene_ENSG00000115221,gene,log2(TPM+1),0.0,8.288000106811523
+gene_ENSG00000113361,gene,log2(TPM+1),0.0,9.837300300598145
+gene_ENSG00000196141,gene,log2(TPM+1),0.028599999845027924,9.31719970703125
+gene_ENSG00000137959,gene,log2(TPM+1),0.0,9.86970043182373
+gene_ENSG00000261183,gene,log2(TPM+1),0.0,6.138899803161621
+gene_ENSG00000178445,gene,log2(TPM+1),0.0,8.108699798583984
+gene_ENSG00000188112,gene,log2(TPM+1),0.0,7.5605998039245605
+gene_ENSG00000179913,gene,log2(TPM+1),0.0,7.101200103759766
+gene_ENSG00000081189,gene,log2(TPM+1),0.014399999752640724,9.390700340270996
+gene_ENSG00000159228,gene,log2(TPM+1),0.0,9.357600212097168
+gene_ENSG00000179820,gene,log2(TPM+1),0.0,8.565199851989746
+gene_ENSG00000079215,gene,log2(TPM+1),0.0,7.876999855041504
+gene_ENSG00000087510,gene,log2(TPM+1),0.0,7.443399906158447
+gene_ENSG00000165238,gene,log2(TPM+1),0.0,8.428199768066406
+gene_ENSG00000265206,gene,log2(TPM+1),0.0,7.130000114440918
+gene_ENSG00000172137,gene,log2(TPM+1),0.0,9.8996000289917
+gene_ENSG00000164695,gene,log2(TPM+1),0.0,6.42110013961792
+gene_ENSG00000198363,gene,log2(TPM+1),0.028599999845027924,11.049799919128418
+gene_ENSG00000142765,gene,log2(TPM+1),0.028599999845027924,7.157700061798096
+gene_ENSG00000189058,gene,log2(TPM+1),0.0,10.832900047302246
+gene_ENSG00000130821,gene,log2(TPM+1),0.08410000056028366,8.898900032043457
+gene_ENSG00000157873,gene,log2(TPM+1),0.0,8.947099685668945
+gene_ENSG00000105928,gene,log2(TPM+1),0.014399999752640724,8.404500007629395
+gene_ENSG00000128710,gene,log2(TPM+1),0.0,7.931399822235107
+gene_ENSG00000184584,gene,log2(TPM+1),0.0,8.61299991607666
+gene_ENSG00000119125,gene,log2(TPM+1),0.0,8.312199592590332
+gene_ENSG00000114315,gene,log2(TPM+1),0.0,9.804900169372559
+gene_ENSG00000072041,gene,log2(TPM+1),0.0,6.809000015258789
+gene_ENSG00000140403,gene,log2(TPM+1),0.07039999961853027,7.570799827575684
+gene_ENSG00000178498,gene,log2(TPM+1),0.0,9.07859992980957
+gene_ENSG00000242574,gene,log2(TPM+1),0.0,9.298299789428711
+gene_ENSG00000084636,gene,log2(TPM+1),0.0,8.049699783325195
+gene_ENSG00000174080,gene,log2(TPM+1),0.0,8.322199821472168
+gene_ENSG00000239713,gene,log2(TPM+1),0.0,8.081199645996094

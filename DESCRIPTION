@@ -1,0 +1,19 @@
+Package: GDSCpredict
+Title: Predict GDSC2 Drug Response from Drug and Cell Features
+Version: 0.1.0
+Authors@R: 
+    person(given = "BIO215 Capstone Team",
+           email = "Zihan.Yang21@student.xjtlu.edu.cn",
+           role = c("aut", "cre"))
+Description: Provides reproducible R inference for a trained two-branch
+    neural network that predicts fitted GDSC2 LN_IC50 values from 987
+    drug molecular features and 1000 gene-expression features.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    jsonlite
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+
